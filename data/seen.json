@@ -57064,6 +57064,331 @@
       "url": "https://www.v2ex.com/t/1265501",
       "first_seen": "2026-12-18T03:08:46.785203+00:00",
       "source_id": "agent-reach-v2ex-hot"
+    },
+    "4c0036e1229cb19f": {
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-ai-game-tools"
+    },
+    "6887fac3a7c5dbc9": {
+      "url": "https://news.ycombinator.com/item?id=50958895",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-ai-game-tools"
+    },
+    "1ab27030b2141e5b": {
+      "url": "https://news.ycombinator.com/item?id=50958206",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-ai-game-tools"
+    },
+    "ec834e3b3bc6f586": {
+      "url": "https://news.ycombinator.com/item?id=50957706",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-ai-game-tools"
+    },
+    "9494086356bba361": {
+      "url": "https://archinect.com/news/article/150349986/habitat-67-s-original-vision-recreated-in-unreal-engine-by-safdie-architects-epic-games-and-neoscape",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-gamedev"
+    },
+    "6299ecfae76ecf5c": {
+      "url": "https://store.steampowered.com/news/app/590830/view/699909759597283363",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-gamedev"
+    },
+    "bc58681e9d19bb4d": {
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-gamedev"
+    },
+    "d7f8c0ea0bd69efc": {
+      "url": "https://pocketmodels.riskgaming.com/welcome",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-gamedev"
+    },
+    "368dab0f5d31deb3": {
+      "url": "https://github.com/CoreyRo/TeamStaq",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-game-ai"
+    },
+    "8a6abf62665e9ec0": {
+      "url": "https://github.com/playdrop-ai/playdrop-plugin",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-game-ai"
+    },
+    "0773c70aac51b7ad": {
+      "url": "https://github.com/sik8h/steam-release-doctor",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-game-ai"
+    },
+    "5b6e42bae637d06d": {
+      "url": "https://github.com/andres280669-droid/VoxFlowAir",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-game-ai"
+    },
+    "a1f99e7c8d9dc2b6": {
+      "url": "https://github.com/khaoskid663/mvo-whats-php",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-game-ai"
+    },
+    "2ca036e1f9a5cd26": {
+      "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "gd-ai"
+    },
+    "6ecc1b68a5af1a4d": {
+      "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "gd-ai"
+    },
+    "4e0662606ecb58f9": {
+      "url": "https://elsewhere.builders/",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "26a872162256d6cd": {
+      "url": "https://agentsplit.net",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "c294f6970f69754e": {
+      "url": "https://github.com/whereisdw/ward",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "3330918f0ce2b765": {
+      "url": "https://github.com/tirai-ai/ronce",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "d43d2f9a21b511ef": {
+      "url": "https://sendaro.email/tools/smtp-bounce-code-decoder",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "b13d256f403efc88": {
+      "url": "https://github.com/rustyardorg/rustyard",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "139533886ece5916": {
+      "url": "https://github.com/moutasemalakkad/context-lift",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "681d263b7fa3a67a": {
+      "url": "https://github.com/citizenadam/kingbalancemusic",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "a9c9bc15fc9b358c": {
+      "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "cfd325701f325ffb": {
+      "url": "https://go-foresee.com/blog/autoinsurancebench",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "f06bb1358c029043": {
+      "url": "https://telosplatforms.com/products/distribution-factory",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "9ccc04ab4c5d319b": {
+      "url": "https://github.com/RayenMlayeh/google-past-page-3",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "93f1bc94a8581eb7": {
+      "url": "https://github.com/grandimam/fang",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "c12725e80863e12f": {
+      "url": "https://news.ycombinator.com/item?id=50957838",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "e7c48f23621b731a": {
+      "url": "https://toolnova.sbs/",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "57ab616217b2dec7": {
+      "url": "https://metarank.co/",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "22ecc68c5d06ca52": {
+      "url": "https://tryrumio.com/assets",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "4881147ca10cb413": {
+      "url": "https://github.com/time4tea/ip-owners",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "db2700b831100fc0": {
+      "url": "https://github.com/gabrielfalcao/mp3-tag-editor/releases/tag/0.1.0",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "dae9d543a347b575": {
+      "url": "https://bloodynora.ai/",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "hn-show"
+    },
+    "806498c14db02881": {
+      "url": "https://www.producthunt.com/products/findmeprofit",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "producthunt"
+    },
+    "5972bf4571ccceb3": {
+      "url": "https://www.producthunt.com/products/b8grid",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "producthunt"
+    },
+    "d565a6967cec6fc4": {
+      "url": "https://www.producthunt.com/products/revternal",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "producthunt"
+    },
+    "db8a13256a52b1b9": {
+      "url": "https://github.com/HLalumiere/rustytsc",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "71bf2a57acbae96d": {
+      "url": "https://github.com/cssmagic/Awesome-AI",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "5bb09c5e5b322af1": {
+      "url": "https://github.com/EvanThalthor/best-of-Agent-Harnesses",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "61b9e2147718e283": {
+      "url": "https://github.com/smithersai/smithers",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "9a1b0a896169f5a5": {
+      "url": "https://github.com/dcc-mcp/stagecut",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "c0c5e081cd823d8c": {
+      "url": "https://github.com/fmflurry/harness-manifesto",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "76d9b294d5e12771": {
+      "url": "https://github.com/brutisthebrut-debug/couch-dimension",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "72766f1a97146e3e": {
+      "url": "https://github.com/Kitsune-27295/Dev.-DBs-Skills",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "7b9ad11c60fc4e52": {
+      "url": "https://www.v2ex.com/t/1265861#reply0",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "5616d7fcf8f0e23b": {
+      "url": "https://www.v2ex.com/t/1265858#reply1",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "d7a41cd0f74928b1": {
+      "url": "https://www.v2ex.com/t/1265849#reply2",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "f804455dc2af9497": {
+      "url": "https://www.v2ex.com/t/1265846#reply2",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "ce702f31d4a38c86": {
+      "url": "https://www.v2ex.com/t/1265841#reply1",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "cf836d7c110dcb2f": {
+      "url": "https://www.v2ex.com/t/1265833#reply1",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "b97978b63c55e732": {
+      "url": "https://www.v2ex.com/t/1265825#reply22",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "3573ee1ea57b1b46": {
+      "url": "https://www.v2ex.com/t/1265824#reply3",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "0113b1fa799f99e8": {
+      "url": "https://www.v2ex.com/t/1265810#reply57",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "3f221be0110b1170": {
+      "url": "https://www.v2ex.com/t/1265743",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "dd6bf8a30f91c320": {
+      "url": "https://www.v2ex.com/t/1265649",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "b815cab1e1257135": {
+      "url": "https://www.v2ex.com/t/1265693",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "be12fb21d0676da4": {
+      "url": "https://www.v2ex.com/t/1265674",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "1ffc3a2bf3ba7c95": {
+      "url": "https://www.v2ex.com/t/1265710",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "848fa0cc99d41b87": {
+      "url": "https://www.v2ex.com/t/1265746",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "58188095002bd68a": {
+      "url": "https://www.v2ex.com/t/1265664",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "748e1cfddde50856": {
+      "url": "https://www.v2ex.com/t/1265697",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "bfa1acb8478f6ce1": {
+      "url": "https://www.v2ex.com/t/1265713",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "2967e73b6bd427ba": {
+      "url": "https://k-i-n-e-x.itch.io/physix",
+      "first_seen": "2026-12-19T03:01:49.819275+00:00",
+      "source_id": "itch-new-popular"
     }
   }
 }
