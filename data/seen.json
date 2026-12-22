@@ -57914,6 +57914,341 @@
       "url": "https://retroarchofficial.itch.io/retroarch",
       "first_seen": "2026-12-21T03:03:01.139254+00:00",
       "source_id": "itch-new-popular"
+    },
+    "17686ff966095e2f": {
+      "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-ai-game-tools"
+    },
+    "cdeb7af44506f232": {
+      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-ai-game-tools"
+    },
+    "396e4209e7ac2b7a": {
+      "url": "https://www.carlospohlod.com/blog/building-a-powerful-3d-game-engine-with-ruby",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-ai-game-tools"
+    },
+    "8b51affe55bdd7ee": {
+      "url": "https://ai-arena.dev",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-ai-game-tools"
+    },
+    "28b811c857c52639": {
+      "url": "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-ai-game-tools"
+    },
+    "8a4955180190263a": {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-gamedev"
+    },
+    "20a821444f3f684f": {
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-gamedev"
+    },
+    "30071c6174854a41": {
+      "url": "https://github.com/dreamboard-games/dreamboard-sdk",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-game-ai"
+    },
+    "9d3d15dd27c76537": {
+      "url": "https://github.com/shixinsong960-spec/bear-run",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-game-ai"
+    },
+    "d34496f749931876": {
+      "url": "https://github.com/EthanWellsSr/task-force",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-game-ai"
+    },
+    "14db0ad2148a628e": {
+      "url": "https://github.com/EntangledBits/Business",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-game-ai"
+    },
+    "9e2bcab9ab0c2a3c": {
+      "url": "https://github.com/FrancisCuarto/orbit-engine",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-game-ai"
+    },
+    "2ad10005febbf76e": {
+      "url": "https://github.com/EasyIndie/EasyGodot",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-game-ai"
+    },
+    "66b9f515db7889b9": {
+      "url": "https://github.com/Gustavoss0406/openstage",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-game-ai"
+    },
+    "29e1e3810cec8a8d": {
+      "url": "https://github.com/lxt15226996276/AgentUiUxFramework",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-game-ai"
+    },
+    "e306b64f7a2ca4cf": {
+      "url": "https://github.com/xiasihao1437/axis-arcade-mcp",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-game-ai"
+    },
+    "be72eaf8e9791278": {
+      "url": "https://confound-it.com/ursa",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "62a56217e41f601f": {
+      "url": "https://mppview.com/",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "daad1a850044b93c": {
+      "url": "https://reelmemes.app/tools",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "eb34eade5b4a7bc4": {
+      "url": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "439e5ccc8749fc77": {
+      "url": "https://gist.github.com/Posnet/ab7f83d3f8f7afadc2f4efab7fa53fa0",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "f89f85bb9b2da748": {
+      "url": "https://github.com/day50-dev/unrefuse",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "e55bdd984eccc86f": {
+      "url": "https://github.com/dzmitrys-dev/sqlx-admin",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "ed0679f1dbdbfe82": {
+      "url": "https://github.com/yzsind/wodenbase",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "8f35c71a2c5b3ba2": {
+      "url": "https://github.com/deepclause/deepclause-rules",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "d5539f5e10e54f1a": {
+      "url": "https://hawkmill.com/?src=show-hn",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "f3265594f15fdbf3": {
+      "url": "https://tokenrate.shiptiffin.app/",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "fac828f944e289f7": {
+      "url": "https://nycwikipedia.greg.technology/",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "52f0f0ec403ff731": {
+      "url": "https://3dtz.world/",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "5d565d6489d0d021": {
+      "url": "https://beachcomb.org/discover",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "ca99dd0febf6829c": {
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "045b2a006d37c912": {
+      "url": "https://goarcade.games/daily-games/",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "ebee149518b9dec4": {
+      "url": "https://www.youtube.com/watch?v=2ErFHrJO0-c",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "e893e4c92374225f": {
+      "url": "https://patchtoday.dev/",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "81f0085ba16d094f": {
+      "url": "https://eskibars.github.io/visualizations/retro/pokemon.html",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-show"
+    },
+    "b4d61d2179e201b1": {
+      "url": "https://baike.baidu.com/en/item/Zhenwu%20M890/4005628",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-cursor-vibe"
+    },
+    "716cb5f8e9221fd0": {
+      "url": "https://github.com/lordamdal/davinci3d",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "hn-cursor-vibe"
+    },
+    "35fe90ca9a0d5edb": {
+      "url": "https://www.producthunt.com/products/screpy",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "producthunt"
+    },
+    "d1037306a6d062c3": {
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "producthunt"
+    },
+    "3ef772314c74a45a": {
+      "url": "https://www.producthunt.com/products/raycast",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "producthunt"
+    },
+    "19db81f110f85996": {
+      "url": "https://github.com/VideoAEO/awesome-videos-md",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "28a48a6a778f4252": {
+      "url": "https://github.com/marein/dev-cockpit",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "6a3e3a5d7936f78f": {
+      "url": "https://github.com/bhdoggett/vibe-sanity",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "abaa2b5ef12dba22": {
+      "url": "https://github.com/impelfin/robotics",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "d0da8be7487546da": {
+      "url": "https://github.com/KimYoungHwan-KR/github_trending_top10",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "259baaed148fd1de": {
+      "url": "https://github.com/awslabs/cli-agent-orchestrator",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "12d7b46422d27a49": {
+      "url": "https://github.com/Igloo302/VibeAll",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "f238dbcecdc2d591": {
+      "url": "https://github.com/vibex-ai/vibex",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "69d64f9f036f2fc4": {
+      "url": "https://github.com/jackmielke/vibe-verse",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "cf3c1136473179de": {
+      "url": "https://github.com/yizhongzhang-cyber/UTP",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "826c8437055e9971": {
+      "url": "https://github.com/arenagroove/awesome-creative-dev-tools",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "github-vibe-coding"
+    },
+    "28dc5a5a64c300f5": {
+      "url": "https://www.v2ex.com/t/1266597#reply0",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "4d274796002c9a1d": {
+      "url": "https://www.v2ex.com/t/1266594#reply0",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "3b69f455e849ed9f": {
+      "url": "https://www.v2ex.com/t/1266585#reply5",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "c473220023d093c3": {
+      "url": "https://www.v2ex.com/t/1266572#reply14",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "b3fe3eeda693d8ea": {
+      "url": "https://www.v2ex.com/t/1266552#reply2",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "v2ex-latest"
+    },
+    "2cc80259a0f4a1f7": {
+      "url": "https://www.v2ex.com/t/1266421",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "2dbd00414b7cdd22": {
+      "url": "https://www.v2ex.com/t/1266501",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "0da2eb716dc20647": {
+      "url": "https://www.v2ex.com/t/1266312",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "0bd8cdd849287697": {
+      "url": "https://www.v2ex.com/t/1266286",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "f1b338b800451051": {
+      "url": "https://www.v2ex.com/t/1266504",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "c4d605f272ef24d3": {
+      "url": "https://www.v2ex.com/t/1266287",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "65571fd3a65b4166": {
+      "url": "https://www.v2ex.com/t/1266335",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "2ae15270b1f404ac": {
+      "url": "https://www.v2ex.com/t/1266494",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "f62f141bf04d99e0": {
+      "url": "https://www.v2ex.com/t/1266316",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "88e8ce1f9f43032c": {
+      "url": "https://www.v2ex.com/t/1266485",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "agent-reach-v2ex-hot"
+    },
+    "dbdf76e3bf80b9e8": {
+      "url": "https://noseblackheadgame.itch.io/nose-blackhead-removal-game-3d",
+      "first_seen": "2026-12-22T04:49:22.043765+00:00",
+      "source_id": "itch-new-popular"
     }
   }
 }

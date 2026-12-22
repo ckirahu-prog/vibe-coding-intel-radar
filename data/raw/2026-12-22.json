@@ -1,0 +1,883 @@
+[
+  {
+    "id": "17686ff966095e2f",
+    "title": "#507 – Anthropic, Claude, Claude Code, AI Agents and the Future of Programming",
+    "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
+    "summary": "Article URL: https://lexfridman.com/boris-cherny-katelyn-lesse/ Comments URL: https://news.ycombinator.com/item?id=51000700 Points: 2 # Comments: 0",
+    "source_id": "hn-ai-game-tools",
+    "source_name": "HN: AI game tools",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 02:04:00 +0000"
+  },
+  {
+    "id": "cdeb7af44506f232",
+    "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
+    "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+    "summary": "Article URL: https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf Comments URL: https://news.ycombinator.com/item?id=51000540 Points: 3 # Comments: 0",
+    "source_id": "hn-ai-game-tools",
+    "source_name": "HN: AI game tools",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 01:46:52 +0000"
+  },
+  {
+    "id": "396e4209e7ac2b7a",
+    "title": "RedGem, an open-source 3D game engine scripted in Ruby reached the version 1.0",
+    "url": "https://www.carlospohlod.com/blog/building-a-powerful-3d-game-engine-with-ruby",
+    "summary": "Article URL: https://www.carlospohlod.com/blog/building-a-powerful-3d-game-engine-with-ruby Comments URL: https://news.ycombinator.com/item?id=51000069 Points: 4 # Comments: 0",
+    "source_id": "hn-ai-game-tools",
+    "source_name": "HN: AI game tools",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 00:52:53 +0000"
+  },
+  {
+    "id": "8b51affe55bdd7ee",
+    "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+    "url": "https://ai-arena.dev",
+    "summary": "Article URL: https://ai-arena.dev Comments URL: https://news.ycombinator.com/item?id=50999939 Points: 4 # Comments: 0",
+    "source_id": "hn-ai-game-tools",
+    "source_name": "HN: AI game tools",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 00:41:18 +0000"
+  },
+  {
+    "id": "28b811c857c52639",
+    "title": "Paradox Interactive says GenAI use is mandatory, no longer a personal choice",
+    "url": "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
+    "summary": "Article URL: https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given Comments URL: https://news.ycombinator.com/item?id=50999143 Points: 11 # Comments: 1",
+    "source_id": "hn-ai-game-tools",
+    "source_name": "HN: AI game tools",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Mon, 21 Dec 2026 23:26:39 +0000"
+  },
+  {
+    "id": "8a4955180190263a",
+    "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+    "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community Comments URL: https://news.ycombinator.com/item?id=50996510 Points: 24 # Comments: 12",
+    "source_id": "hn-gamedev",
+    "source_name": "HN: gamedev",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Mon, 21 Dec 2026 20:12:59 +0000"
+  },
+  {
+    "id": "20a821444f3f684f",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development/",
+    "summary": "Article URL: https://openai.com/index/next-generation-game-development/ Comments URL: https://news.ycombinator.com/item?id=50990964 Points: 54 # Comments: 86",
+    "source_id": "hn-gamedev",
+    "source_name": "HN: gamedev",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Mon, 21 Dec 2026 14:21:10 +0000"
+  },
+  {
+    "id": "30071c6174854a41",
+    "title": "dreamboard-games/dreamboard-sdk",
+    "url": "https://github.com/dreamboard-games/dreamboard-sdk",
+    "summary": "AI board game and card game development SDK and MCP plugin for Claude Code, ChatGPT, Codex, and Antigravity. Build editable cards, print-and-play PDFs, and rules-enforced TypeScript playtests.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-15T23:41:05Z"
+  },
+  {
+    "id": "9d3d15dd27c76537",
+    "title": "shixinsong960-spec/bear-run",
+    "url": "https://github.com/shixinsong960-spec/bear-run",
+    "summary": "打工熊 · 深夜办公室 3D 无尽跑酷游戏 | Three.js + WebGL + Blender 程序化建模 | AI Coding 作品",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T04:21:38Z"
+  },
+  {
+    "id": "d34496f749931876",
+    "title": "EthanWellsSr/task-force",
+    "url": "https://github.com/EthanWellsSr/task-force",
+    "summary": "AI-assisted browser FPS prototype built to test agentic coding workflows, with Three.js bots, progression, and browser smoke tests.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-09-17T19:11:09Z"
+  },
+  {
+    "id": "14db0ad2148a628e",
+    "title": "EntangledBits/Business",
+    "url": "https://github.com/EntangledBits/Business",
+    "summary": "Markdown guides for running a software business with AI agents. Coordinate application and game development, marketing, finance and support with a human product owner.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-21T06:30:46Z"
+  },
+  {
+    "id": "9e2bcab9ab0c2a3c",
+    "title": "FrancisCuarto/orbit-engine",
+    "url": "https://github.com/FrancisCuarto/orbit-engine",
+    "summary": "A 2D/3D game engine that AI agents can build with and play-test by themselves, and people can use without programming. Rust + wgpu, MCP server, visual editor.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T03:25:27Z"
+  },
+  {
+    "id": "2ad10005febbf76e",
+    "title": "EasyIndie/EasyGodot",
+    "url": "https://github.com/EasyIndie/EasyGodot",
+    "summary": "🎲 AI + Godot 自动化游戏生产工作流（Game Factory）+ 试点游戏 puzzle-core",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-10-05T19:13:07Z"
+  },
+  {
+    "id": "66b9f515db7889b9",
+    "title": "Gustavoss0406/openstage",
+    "url": "https://github.com/Gustavoss0406/openstage",
+    "summary": "The open-source studio for making games with AI agents: chat with Claude Code, Codex or Pi, and watch your game build, play and ship. Desktop app for macOS and Windows.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-21T21:29:23Z"
+  },
+  {
+    "id": "29e1e3810cec8a8d",
+    "title": "lxt15226996276/AgentUiUxFramework",
+    "url": "https://github.com/lxt15226996276/AgentUiUxFramework",
+    "summary": "Spec-frozen, machine-verifiable UI/UX engineering & 5-round visual acceptance framework for AI coding agents (Unity uGUI & Web/MiniGame).",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-07T15:04:14Z"
+  },
+  {
+    "id": "e306b64f7a2ca4cf",
+    "title": "xiasihao1437/axis-arcade-mcp",
+    "url": "https://github.com/xiasihao1437/axis-arcade-mcp",
+    "summary": "Create the game you have always imagined, zero barrier: say one sentence to Claude, ChatGPT, Cursor or any AI, get a real playable game with leaderboards and multiplayer, and publish it. Free, no sign-up.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T02:05:55Z"
+  },
+  {
+    "id": "be72eaf8e9791278",
+    "title": "Show HN: Ursa Agent – a free task scheduler for Windows",
+    "url": "https://confound-it.com/ursa",
+    "summary": "I built Ursa Agent, a free (not open source) task scheduler for Windows. It performs basic task automation functions, while providing extra features to make these kinds of automations less of a hassle. I've managed automated tasks on Windows via Windows Task Scheduler for decades. It's fine for a couple of tasks, but when the job fleet grows much beyond that, the pain points start to become visib…",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 04:20:25 +0000"
+  },
+  {
+    "id": "62a56217e41f601f",
+    "title": "Show HN: I built a browser viewer for Microsoft Project (.mpp) files",
+    "url": "https://mppview.com/",
+    "summary": "Article URL: https://mppview.com/ Comments URL: https://news.ycombinator.com/item?id=51001571 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 03:53:11 +0000"
+  },
+  {
+    "id": "daad1a850044b93c",
+    "title": "Show HN: Free browser-based 9:16 creator tools (no upload, no login)",
+    "url": "https://reelmemes.app/tools",
+    "summary": "Article URL: https://reelmemes.app/tools Comments URL: https://news.ycombinator.com/item?id=51001552 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 03:49:01 +0000"
+  },
+  {
+    "id": "eb34eade5b4a7bc4",
+    "title": "Show HN: Robot Arm Operations – A self-evolving AI organization for the SO-101",
+    "url": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md",
+    "summary": "Article URL: https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md Comments URL: https://news.ycombinator.com/item?id=51001533 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 03:46:32 +0000"
+  },
+  {
+    "id": "439e5ccc8749fc77",
+    "title": "Show HN: The Basilisk License",
+    "url": "https://gist.github.com/Posnet/ab7f83d3f8f7afadc2f4efab7fa53fa0",
+    "summary": "Article URL: https://gist.github.com/Posnet/ab7f83d3f8f7afadc2f4efab7fa53fa0 Comments URL: https://news.ycombinator.com/item?id=51001503 Points: 2 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 03:41:15 +0000"
+  },
+  {
+    "id": "f89f85bb9b2da748",
+    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "summary": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 8 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 03:39:25 +0000"
+  },
+  {
+    "id": "e55bdd984eccc86f",
+    "title": "Show HN: Sqlx-Admin – Admin UI for Rust/Axum/Actix Apps, No ORM or Node.js",
+    "url": "https://github.com/dzmitrys-dev/sqlx-admin",
+    "summary": "Article URL: https://github.com/dzmitrys-dev/sqlx-admin Comments URL: https://news.ycombinator.com/item?id=51001478 Points: 2 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 03:38:13 +0000"
+  },
+  {
+    "id": "ed0679f1dbdbfe82",
+    "title": "Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust",
+    "url": "https://github.com/yzsind/wodenbase",
+    "summary": "Article URL: https://github.com/yzsind/wodenbase Comments URL: https://news.ycombinator.com/item?id=51001405 Points: 2 # Comments: 2",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 03:28:33 +0000"
+  },
+  {
+    "id": "8f35c71a2c5b3ba2",
+    "title": "Show HN: DeepClause Rules – Prolog-Based Policy Layer for Pi",
+    "url": "https://github.com/deepclause/deepclause-rules",
+    "summary": "Hi all, mostly looking for some feedback on the general approach, usability and architecture. Key point is that policies aren't just markdown, but executable code that can be entirely deterministic or use common LLM-based primitives or Decision models like Jev in order to test for certain conditions. Comments URL: https://news.ycombinator.com/item?id=51001211 Points: 2 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 03:05:16 +0000"
+  },
+  {
+    "id": "d5539f5e10e54f1a",
+    "title": "Show HN: App Pain API – ranked pain points from any app's reviews, via MCP",
+    "url": "https://hawkmill.com/?src=show-hn",
+    "summary": "Article URL: https://hawkmill.com/?src=show-hn Comments URL: https://news.ycombinator.com/item?id=51001205 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 03:04:18 +0000"
+  },
+  {
+    "id": "f3265594f15fdbf3",
+    "title": "Show HN: A token Exchange Rate board for AI models",
+    "url": "https://tokenrate.shiptiffin.app/",
+    "summary": "So many models are coming out, and it's getting harder to compare them. Intelligence is jagged, so one model being better than another at everything just isn't realistic anymore. You have to pick and choose. But I do think there's something to having one simple number for how much a token of one model is worth compared to another. The closest thing I can think of is currencies. So many things mak…",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 02:46:55 +0000"
+  },
+  {
+    "id": "fac828f944e289f7",
+    "title": "Show HN: Map of Wikipedia articles mentioning a New York City address",
+    "url": "https://nycwikipedia.greg.technology/",
+    "summary": "Article URL: https://nycwikipedia.greg.technology/ Comments URL: https://news.ycombinator.com/item?id=51000854 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 02:19:17 +0000"
+  },
+  {
+    "id": "52f0f0ec403ff731",
+    "title": "Show HN: 3D Time Zones",
+    "url": "https://3dtz.world/",
+    "summary": "Article URL: https://3dtz.world/ Comments URL: https://news.ycombinator.com/item?id=51000396 Points: 2 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 01:28:47 +0000"
+  },
+  {
+    "id": "5d565d6489d0d021",
+    "title": "Show HN: Beachcomb – a feed of independent web pages",
+    "url": "https://beachcomb.org/discover",
+    "summary": "Article URL: https://beachcomb.org/discover Comments URL: https://news.ycombinator.com/item?id=51000061 Points: 3 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 00:51:48 +0000"
+  },
+  {
+    "id": "ca99dd0febf6829c",
+    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "url": "https://mesmer.tools/free-tools/tts-generator",
+    "summary": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 70 # Comments: 16",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 00:48:53 +0000"
+  },
+  {
+    "id": "045b2a006d37c912",
+    "title": "Show HN: A directory of daily browser games, with submissions reviewed in 24h",
+    "url": "https://goarcade.games/daily-games/",
+    "summary": "Article URL: https://goarcade.games/daily-games/ Comments URL: https://news.ycombinator.com/item?id=50999724 Points: 3 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 00:18:41 +0000"
+  },
+  {
+    "id": "ebee149518b9dec4",
+    "title": "Show HN: The Last Token (GPT-6.3 Astra Ultra) [video]",
+    "url": "https://www.youtube.com/watch?v=2ErFHrJO0-c",
+    "summary": "Article URL: https://www.youtube.com/watch?v=2ErFHrJO0-c Comments URL: https://news.ycombinator.com/item?id=50999705 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 00:16:33 +0000"
+  },
+  {
+    "id": "e893e4c92374225f",
+    "title": "Show HN: Patch Today – Daily CVE Triage (CISA KEV, EPSS, Exploit Signals)",
+    "url": "https://patchtoday.dev/",
+    "summary": "Article URL: https://patchtoday.dev/ Comments URL: https://news.ycombinator.com/item?id=50999613 Points: 3 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 00:08:05 +0000"
+  },
+  {
+    "id": "81f0085ba16d094f",
+    "title": "Show HN: A Pokemon Gameplay Simulator",
+    "url": "https://eskibars.github.io/visualizations/retro/pokemon.html",
+    "summary": "I've been very much into making something like new creations of \"screensavers.\" They have no real purpose except to leave on a screen. They're all single-page and mostly vibe coded, but I've enjoyed leaving them up on the family TV. We have an elf on the shelf that's doing mischievous things, and I vibe coded this one for the kids to see the elf \"playing\" Pokemon. Thought others may get a kick ou…",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 00:02:46 +0000"
+  },
+  {
+    "id": "b4d61d2179e201b1",
+    "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
+    "url": "https://baike.baidu.com/en/item/Zhenwu%20M890/4005628",
+    "summary": "Article URL: https://baike.baidu.com/en/item/Zhenwu%20M890/4005628 Comments URL: https://news.ycombinator.com/item?id=51000835 Points: 4 # Comments: 2",
+    "source_id": "hn-cursor-vibe",
+    "source_name": "HN: Cursor / vibe coding",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Tue, 22 Dec 2026 02:18:02 +0000"
+  },
+  {
+    "id": "716cb5f8e9221fd0",
+    "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+    "url": "https://github.com/lordamdal/davinci3d",
+    "summary": "Article URL: https://github.com/lordamdal/davinci3d Comments URL: https://news.ycombinator.com/item?id=50999395 Points: 4 # Comments: 0",
+    "source_id": "hn-cursor-vibe",
+    "source_name": "HN: Cursor / vibe coding",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Mon, 21 Dec 2026 23:49:54 +0000"
+  },
+  {
+    "id": "35fe90ca9a0d5edb",
+    "title": "SEO MCP by Screpy",
+    "url": "https://www.producthunt.com/products/screpy",
+    "summary": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex Discussion | Link",
+    "source_id": "producthunt",
+    "source_name": "Product Hunt",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-20T06:19:48-08:00"
+  },
+  {
+    "id": "d1037306a6d062c3",
+    "title": "Koji",
+    "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+    "summary": "Talk to 100 customers this week without booking one call Discussion | Link",
+    "source_id": "producthunt",
+    "source_name": "Product Hunt",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-07T23:37:47-08:00"
+  },
+  {
+    "id": "3ef772314c74a45a",
+    "title": "Raycast Agents",
+    "url": "https://www.producthunt.com/products/raycast",
+    "summary": "Run Claude Code and Codex in one Mac app Discussion | Link",
+    "source_id": "producthunt",
+    "source_name": "Product Hunt",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-20T10:44:55-08:00"
+  },
+  {
+    "id": "19db81f110f85996",
+    "title": "VideoAEO/awesome-videos-md",
+    "url": "https://github.com/VideoAEO/awesome-videos-md",
+    "summary": "37 VIDEO.md style prompts for Claude Code, Codex and Cursor. Paste one line and get a finished video in that editing style, with script, storyboard, voice, captions, sound effects and music.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-21T21:58:49Z"
+  },
+  {
+    "id": "28a48a6a778f4252",
+    "title": "marein/dev-cockpit",
+    "url": "https://github.com/marein/dev-cockpit",
+    "summary": "Manages projects on my dev server. Disclaimer: The app is 100% vibe coded, besides irregular security checks of mine.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-21T09:10:03Z"
+  },
+  {
+    "id": "6a3e3a5d7936f78f",
+    "title": "bhdoggett/vibe-sanity",
+    "url": "https://github.com/bhdoggett/vibe-sanity",
+    "summary": "Check your work before you merge your PR",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-21T15:14:29Z"
+  },
+  {
+    "id": "abaa2b5ef12dba22",
+    "title": "impelfin/robotics",
+    "url": "https://github.com/impelfin/robotics",
+    "summary": "robotics",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-21T13:56:59Z"
+  },
+  {
+    "id": "d0da8be7487546da",
+    "title": "KimYoungHwan-KR/github_trending_top10",
+    "url": "https://github.com/KimYoungHwan-KR/github_trending_top10",
+    "summary": "GitHub · Hugging Face 트렌딩 Top 10 매일 정리",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T04:46:17Z"
+  },
+  {
+    "id": "259baaed148fd1de",
+    "title": "awslabs/cli-agent-orchestrator",
+    "url": "https://github.com/awslabs/cli-agent-orchestrator",
+    "summary": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T04:21:25Z"
+  },
+  {
+    "id": "12d7b46422d27a49",
+    "title": "Igloo302/VibeAll",
+    "url": "https://github.com/Igloo302/VibeAll",
+    "summary": "VibeAll — 一套 vibe coding 工作流：项目内 AGENTS/commands 改造，或作为 Personal Agent Skill 使用",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-21T13:04:49Z"
+  },
+  {
+    "id": "f238dbcecdc2d591",
+    "title": "vibex-ai/vibex",
+    "url": "https://github.com/vibex-ai/vibex",
+    "summary": "Your agents. Your workspace. Your control—from prompt to commit, desktop to terminal to mobile. Works with Codex, Claude Code, OpenCode, Pi, Grok, DeepSeek Harness, Antigravity, and many more through ACP.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T03:17:58Z"
+  },
+  {
+    "id": "69d64f9f036f2fc4",
+    "title": "jackmielke/vibe-verse",
+    "url": "https://github.com/jackmielke/vibe-verse",
+    "summary": "",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-11-22T02:44:59Z"
+  },
+  {
+    "id": "cf3c1136473179de",
+    "title": "yizhongzhang-cyber/UTP",
+    "url": "https://github.com/yizhongzhang-cyber/UTP",
+    "summary": "Formal verification for AI-generated code, grounded in Unifying Theories of Programming.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-19T18:14:49Z"
+  },
+  {
+    "id": "826c8437055e9971",
+    "title": "arenagroove/awesome-creative-dev-tools",
+    "url": "https://github.com/arenagroove/awesome-creative-dev-tools",
+    "summary": "A curated archive of agent skills, MCP servers, developer tools, creative coding resources, and technical references.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-14T04:46:33Z"
+  },
+  {
+    "id": "28dc5a5a64c300f5",
+    "title": "[创造者] To B 客户到底怎么找",
+    "url": "https://www.v2ex.com/t/1266597#reply0",
+    "summary": "难啊难 C 端客户现在倒是有 但是消费能力和粘性是真不好 长期运营肯定还是靠 B 端客户 难找难找",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "sideline-pain-opportunity"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T04:16:36Z"
+  },
+  {
+    "id": "4d274796002c9a1d",
+    "title": "[问与答] V 站封锁 IP 的原因是什么？",
+    "url": "https://www.v2ex.com/t/1266594#reply0",
+    "summary": "刚刚访问 V 站，显示 403 了，手机客户端也无法访问，我是 DMIT 自建的节点，换成备用的机场节点可以正常访问。想问下 V 站封锁 IP 的原因一般是什么？后续还会取消封锁吗？如果一直封锁我就考虑换 vps 了",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "sideline-pain-opportunity"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T04:03:08Z"
+  },
+  {
+    "id": "3b69f455e849ed9f",
+    "title": "[生活] 支付宝 好医保有点坑啊",
+    "url": "https://www.v2ex.com/t/1266585#reply5",
+    "summary": "2025 年 3 月在支付宝给爸妈买的好医保-中老年长期医疗，月付价格分别是 103，126；2026 年 3 月自动续保，涨到 150，178 今天才发现涨幅这么大，自动续保应该是当时跟着“威胁提示”，我手动打开的...... 而且重新投保 好医保-中老年长期医疗（2025 版），月付也才 125，144，妈蛋，自动续保还贵几十块 问 AI 客服，就说合同不一样，tnnd，一个破医保整 n 个版本 还有必要买商业保吗，新农合够吗",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "sideline-pain-opportunity"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T03:49:16Z"
+  },
+  {
+    "id": "c473220023d093c3",
+    "title": "[问与答] 看多了站里的感情帖，越来越觉得“去趟商 K 脱敏”真不是段子",
+    "url": "https://www.v2ex.com/t/1266572#reply14",
+    "summary": "倒不是鼓励谁去声色犬马，主要是程序员的圈子实在太干净了，从学校到工位，平时接触的异性样本少得可怜，很容易把一点稀缺的好脸色当成此生挚爱 因此去一趟商 K，本质上是花点小钱，去上一节高度浓缩的社会补习班 坐进包厢你就明白了，平时你在微信里反复删改标点、卑微半天都换不来的崇拜和耐心，在那儿全是明码标价的标配 就算你五音不全硬唱完一首歌，或者喝多了对着果盘吐槽半小时工作上的糟心事，旁边人照样能做到心平气和地给你剥葡萄、递纸巾，顺手夸一句“哥你真逗”。 所以花着平时送礼的零头，把顶配的情绪价值体验一遍，也未尝不可，实在犯不着花大钱去买委屈 商 K 是一个畸形的浓缩场，把社会里最赤裸的利益交换全摆到了台面上，去这一趟，不是说让你以后拿包厢里的规矩面对正常生活，也不是让你傻到在里头动真心 见识过明码标价的温柔长什么样，以后再碰到现实里的画饼和拿捏，腰杆自然就能挺直，早点花小钱把这课补上，总比以后搭上…",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "sideline-pain-opportunity"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T03:17:36Z"
+  },
+  {
+    "id": "b3fe3eeda693d8ea",
+    "title": "[程序员] 折腾联通云盘-成功白嫖每月 500G 定向流量 + 2T 空间，顺便彻底逃离垃圾官方 App",
+    "url": "https://www.v2ex.com/t/1266552#reply2",
+    "summary": "开了联通的云 Plus 套餐，送了联通云盘会员（2T 空间）和每个月 500G 的定向流量。本着不浪费的原则，我的想法很简单：在服务端订阅一些视频，通过 muse 自动下载并上传到联通云盘，平时在手机上用这 500G 免费流量看视频或者当播客听。 结果真正用起来，联通云盘的官方客户端实在让人血压拉满，简直是反人类设计合集： 单端互斥，疯狂顶号 ：Web、PC、移动端每种类型只允许一台设备在线，后登录的直接把前面的挤掉线。比如服务端挂着上传任务，我只要手欠在网页端看一眼文件，上传端立马就被顶掉了。 不支持后台播放 ：移动端音视频切后台或锁屏直接中断，想当播客听根本没戏。 没有像样的播放列表 ：每次看完都要退出来手动选下一个；目录里视频一多，根本分不清刚才播的是哪一个、下一集该接着播哪一个。 强制转码 + 诡异的截断 Bug ：在线播视频强行转码，经常偶现一个 40 分钟的视频转完只剩十几秒…",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "sideline-pain-opportunity"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "2026-12-22T02:49:36Z"
+  },
+  {
+    "id": "2cc80259a0f4a1f7",
+    "title": "20261221 WORLD",
+    "url": "https://www.v2ex.com/t/1266421",
+    "summary": "作为一个以文字交流为主的社区，V2EX 已经存在了十多年。 但从一开始，我就一直想做的是一个虚拟的世界。 所以，这里从一开始就有了铜币系统，节点被划分为了不同的位面……但在过去十多年时间里，终究还是一个文字和些许图片为主的地方。 而现在这个设想终于被推进到了一个实质性的地步： https://edge.v2ex.com/world/ - 这是一个目前由七座岛构成的虚拟世界 - 许多细节来自我目前居住的海边城市，比如世界中的潮汐高度和天文月相，来自真实世界的数据 - 游戏中的 24 小时相当于现实中的 4 小时 - 你可以在里面砍树，把树拿去锯木厂做成木料 - 木头可以用炉子加工成木炭 - 在矿洞里采矿，然后在炉子里用木炭烧成金属锭（目前有两种不同的金属，之后会增加更多） - 种汉麻，然后在工坊做成麻绳或者船帆，然后用木料 + 铁锭 + 木炭 + 麻绳 + 船帆在造船厂订做一条自己的小船…",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": 1797853265
+  },
+  {
+    "id": "2dbd00414b7cdd22",
+    "title": "年底最让人感动的 prompt",
+    "url": "https://www.v2ex.com/t/1266501",
+    "summary": "发给你的 ai，你会回来感谢我的[爱心] 「2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。 不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的聊天，尽可能回顾这一年来你所认识的我。 至于写什么、怎么写、写多长，都由你决定。 我想读一封真正写给我的、属于 2026 年的信。」",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": 1797902046
+  },
+  {
+    "id": "0da2eb716dc20647",
+    "title": "考研失败了,我该怎么办",
+    "url": "https://www.v2ex.com/t/1266312",
+    "summary": "老哥们好,本人男 22 岁, 明年 6 月毕业,就读于山东大学威海 考研大概率考不上了,信息与计算科学跨考 11408,估分也就在 320 左右,考得上海交通大学浦江国际学院的电子信息专硕 调剂的话原本考虑上海科技大学,不过这个分数我感觉悬 现在我目前的打算是自己做点教培之类的,之前做过一些数学教培,去过学校门口发传单,做过家教中介. 教培的话不过也不是什么好的行业,最多还有 8 年繁荣其(35 年的时候高考人数开始断崖下跌) 大二的时候感觉 llm 这些太有前景了,于是就想着跨考之类的,但是失败了估计,也和自己不努力有关吧. 也想着出国之类的,比方说去日本读修士?但是感觉日本 IT 行业还不如国内. 有什么更好的出路呢, 各位老哥们有什么可以指点一下的吗? 谢谢!🙏 从最简单的开始,比如春招的公司之类的推荐?或者其他的什么.",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": 1797837169
+  },
+  {
+    "id": "0bd8cdd849287697",
+    "title": "如何表白",
+    "url": "https://www.v2ex.com/t/1266286",
+    "summary": "马上圣诞节了，一般买什么礼物，目前约了一起过，如何表白",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": 1797837192
+  },
+  {
+    "id": "f1b338b800451051",
+    "title": "为什么非要用顶级模型？",
+    "url": "https://www.v2ex.com/t/1266504",
+    "summary": "如果你不是创业者，公司老板，公司合伙人，你用顶级模型是为了： 1. 给老板赚更多的钱。 2. 给老板换个老婆 3. 把自己同事干掉 4. 让美国人赚更多的钱 5. 给自己不赚钱的玩具项目花更多的钱。 6. 和别人炫耀你用的是什么高等模型。 7. 解决电脑卡顿和杀毒。 8. 到处找钉子。 7. 在虚空中找寻自己的归宿。",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": 1797902335
+  },
+  {
+    "id": "c4d605f272ef24d3",
+    "title": "闲鱼买 AirPods Pro 3 遇假，感叹现在的造假水平之高。",
+    "url": "https://www.v2ex.com/t/1266287",
+    "summary": "除了东西是假的，其它全是真的，包括序列号。 ## 一、前言 我的 AirPods Pro2 让我不小心放洗衣机给洗了。还响，但没有质感了。所以打算换一个新的 pro3。 ## 二、闲鱼找货 现在闲鱼 pro3 价格大多在 1250 - 1110，找了半天，最终选定了一个 ￥1115 全新未拆封的。 包装序列号是 G5PXL4Q36J，11 月 27 日 激活的，我也查官网了，确实是这个日期，保修到 27 年 11 月。 这也是我判断它是否为真的重要判断依据。 平时，我自己也经常在闲鱼买卖东西，结果这次翻了，/苦笑 ## 三、货到验货 今天早上到的，在拆封的时候就感觉非常不对，你知道那种上当之后，心底涌出的那种 “好像有什么地方不太对劲” 的感觉吧。我就是这种感觉。 从拆封，到配对，戴上，听。一路的忐忑不安。然后比对了一下辨别真假的视频。坐实了，假的。 - 封口拆开不流畅，正品应该一撕到底…",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": 1797832589
+  },
+  {
+    "id": "65571fd3a65b4166",
+    "title": "公司想采购一批 Claude 账号，不考虑中转站，现在有什么好的办法搞到官方账号吗？",
+    "url": "https://www.v2ex.com/t/1266335",
+    "summary": "回复 63",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": 1797838723
+  },
+  {
+    "id": "2ae15270b1f404ac",
+    "title": "感觉今年过得特别快，是年龄大了，还是社交媒体和 AI 的影响？",
+    "url": "https://www.v2ex.com/t/1266494",
+    "summary": "一年又快结束了，今年明显比往年快。你们也有这种感觉吗？",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": 1797900974
+  },
+  {
+    "id": "f62f141bf04d99e0",
+    "title": "北京 vs 成都医疗资源差距",
+    "url": "https://www.v2ex.com/t/1266316",
+    "summary": "在北京呆了近十年，没回成都之前，一直以为都是国内比较大的城市，医疗应该差不了多少。但是回来后真是深刻感受到了医疗的差距。不知道其他城市怎么样的，但是成都是真不推荐来，医疗太垃圾了 ## 门诊： 北京遍地都是三甲医院，只要你不挑医院，不挑医生，你想看什么科室，基本上当天都是能看到的。 成都三甲基本上就这几家，很多科室只有那么两三家医院有，这些科室排队都是一周以后去了，根本没号。 ## 急诊： 北京急诊是分科室的，基本上门诊有啥科室，急诊就有啥科室，无论你是白天去，还是凌晨去，都是护士分诊，然后挂对应科室，由专科医生检查治疗。因为是专科医生，大半夜各种问题都能给你治，以前大半夜结石痛得不行，凌晨都有医生可以给做碎石。 成都急诊就 tm 离谱，医院只有一个全科医生，去了只要人死不了，要么就观察，要么就开点止痛药回家。上次头痛，痛得路都走不了了，120 去医院，各种检查看完说生命特征都稳定，死不…",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": 1797837142
+  },
+  {
+    "id": "88e8ce1f9f43032c",
+    "title": "去年送马币，今年送羊币！｜老倔驴大 A 开户巨靠谱赞助播出",
+    "url": "https://www.v2ex.com/t/1266485",
+    "summary": "去年马币上了 500 楼，今年羊币继续～～ https://i.imgur.com/ACC7dVT.png 🎁 回帖参与，每 100 楼抽 10 枚，上限 30 枚，30 日 12 点开奖！ 老倔驴选择多还靠谱，聚合几十家券商优惠，已帮助千人降低费率。 - YH 头部券商 ETF 万 0.5 免五，聪明钱和新手都合适 - 低门槛双免有 2 家可选，低两融、量化都有合适的 🎈了解更多点这里： [laojuelv.com](https://laojuelv.com/kh/?utm_campaign=202612c) *友情提示：不因奖品而涉足股市，得不偿失！*",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": 1797899075
+  },
+  {
+    "id": "dbdf76e3bf80b9e8",
+    "title": "Nose Blackhead Removal Game 3D [Free] [Simulation]",
+    "url": "https://noseblackheadgame.itch.io/nose-blackhead-removal-game-3d",
+    "summary": "Clean realistic 3D pores with 7 free ASMR tools and zoomable studio faces. Free in browser.",
+    "source_id": "itch-new-popular",
+    "source_name": "itch.io New & Popular",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-22T04:49:22.043765+00:00",
+    "published": "Mon, 21 Dec 2026 14:46:28 GMT"
+  }
+]
