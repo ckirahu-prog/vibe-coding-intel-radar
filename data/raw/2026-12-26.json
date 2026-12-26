@@ -1,0 +1,828 @@
+[
+  {
+    "id": "a68c2200641f1358",
+    "title": "The path to an AI-native SDLC: where and how to start",
+    "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+    "summary": "Article URL: https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start Comments URL: https://news.ycombinator.com/item?id=51054733 Points: 4 # Comments: 0",
+    "source_id": "hn-ai-game-tools",
+    "source_name": "HN: AI game tools",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 22:45:13 +0000"
+  },
+  {
+    "id": "317df240e6d9cf9e",
+    "title": "Show HN: Which AI builds the best 3D models?",
+    "url": "https://rickshawbench.com/",
+    "summary": "Article URL: https://rickshawbench.com/ Comments URL: https://news.ycombinator.com/item?id=51054664 Points: 6 # Comments: 8",
+    "source_id": "hn-ai-game-tools",
+    "source_name": "HN: AI game tools",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 22:34:47 +0000"
+  },
+  {
+    "id": "2760f18c3f43b2bd",
+    "title": "Show HN: Swaydio – a webcam rhythm game, supports local music",
+    "url": "https://swaydio.com/",
+    "summary": "(Best in Chrome) How it works: MediaPipe for body tracking; three.js for rendering; camera pictures and songs you load are local only and never leave your computer Songs are a huge bottleneck, still haven't cracked it yet. Using Claude + Suno; melody and production etc are great, but the lyrics are more miss than hit. Sinking a lot of time into listening to and revising songs. Tried to ask Claude…",
+    "source_id": "hn-ai-game-tools",
+    "source_name": "HN: AI game tools",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 18:48:48 +0000"
+  },
+  {
+    "id": "f236af2758d65919",
+    "title": "GeWuYou/GFramework",
+    "url": "https://github.com/GeWuYou/GFramework",
+    "summary": "Modular C# & Godot 4.8 (.NET 10) game architecture framework — CQRS, Arch ECS, typed YAML/Schema config, source generators, VFX & AI-ready docs.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T03:42:22Z"
+  },
+  {
+    "id": "c9b977e9494bfd52",
+    "title": "TristinWen/ViewportAtlas",
+    "url": "https://github.com/TristinWen/ViewportAtlas",
+    "summary": "Offline Unity UI rendering for AI agents. Preview uGUI prefabs across screen sizes, detect layout issues, and verify fixes from Python without installing Unity.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-24T06:33:51Z"
+  },
+  {
+    "id": "ea572fc59042f0b0",
+    "title": "Emulator000/uttermade",
+    "url": "https://github.com/Emulator000/uttermade",
+    "summary": "A skill that lets people who do not program make real apps and complete games by talking to their AI agent.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T02:46:30Z"
+  },
+  {
+    "id": "1ff41a50b7579d1e",
+    "title": "Aureliolo/steamship",
+    "url": "https://github.com/Aureliolo/steamship",
+    "summary": "Upload your game's builds to Steam from your terminal, from CI, or by asking an AI app through MCP. steamship checks your build scripts and files before anything is sent, runs Valve's own steamcmd, and gives you the BuildID or the reason it failed. It never saves your Steam password.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T02:34:47Z"
+  },
+  {
+    "id": "9c102b87004697ee",
+    "title": "holoduke/Vibe",
+    "url": "https://github.com/holoduke/Vibe",
+    "summary": "Open-world 3D game engine and first-person game in C++20 and Vulkan, written entirely by AI. Hardware ray tracing, ray-marched procedural planet, seasons and weather, motion-matched characters, ragdolls, car physics, fiolage, large area rendering, LAN multiplayer. DLSS 3 / FSR 3.1.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-25T13:08:43Z"
+  },
+  {
+    "id": "595dc4d0ea895371",
+    "title": "gamedev-superpowers/gamedev-superpowers",
+    "url": "https://github.com/gamedev-superpowers/gamedev-superpowers",
+    "summary": "Game development skills for AI agents, and an interactive handbook for humans",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T02:32:11Z"
+  },
+  {
+    "id": "ea4cae15e75fcd94",
+    "title": "dcc-mcp/dcc-mcp-material-maker",
+    "url": "https://github.com/dcc-mcp/dcc-mcp-material-maker",
+    "summary": "Material Maker MCP adapter for AI agents to inspect and validate .ptex graphs and export procedural materials through the native CLI in DCC-MCP.",
+    "source_id": "github-game-ai",
+    "source_name": "GitHub: game-dev + AI repos",
+    "topics": [
+      "ai-game-dev"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-11-01T09:53:56Z"
+  },
+  {
+    "id": "e64d63f46eaf3273",
+    "title": "Show HN: LabWired is an open HW simulator. Design electronics in the browser",
+    "url": "https://github.com/w1ne/labwired-core",
+    "summary": "Article URL: https://github.com/w1ne/labwired-core Comments URL: https://news.ycombinator.com/item?id=51056867 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 03:06:47 +0000"
+  },
+  {
+    "id": "38bc99ea442b1a21",
+    "title": "Show HN: TailNative – HTML/Tailwind to Native macOS AppKit in Pure Go (2.5 MB)",
+    "url": "https://github.com/akapril/tailnative",
+    "summary": "Article URL: https://github.com/akapril/tailnative Comments URL: https://news.ycombinator.com/item?id=51056844 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 03:04:25 +0000"
+  },
+  {
+    "id": "4c28527b96624f74",
+    "title": "Show HN: MailIsle – Open-source, self-hostable multi-account email client",
+    "url": "https://github.com/answerwisedev/MailIsle",
+    "summary": "Article URL: https://github.com/answerwisedev/MailIsle Comments URL: https://news.ycombinator.com/item?id=51056604 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 02:33:39 +0000"
+  },
+  {
+    "id": "0fc15b7125e7ddc5",
+    "title": "Show HN: A fast TUI for managing Azure Key Vault secrets written in Rust",
+    "url": "https://github.com/jkoessle/akv-tui-rs",
+    "summary": "Article URL: https://github.com/jkoessle/akv-tui-rs Comments URL: https://news.ycombinator.com/item?id=51056501 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 02:19:16 +0000"
+  },
+  {
+    "id": "c235d54c3a07e616",
+    "title": "Show HN: AI Crew Room – Ask multiple AIs in one room and see where they disagree",
+    "url": "https://aicrewroom.com",
+    "summary": "Article URL: https://aicrewroom.com Comments URL: https://news.ycombinator.com/item?id=51056418 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 02:06:00 +0000"
+  },
+  {
+    "id": "6f28da03c309adaa",
+    "title": "Show HN: Linenbook – A lightweight, offline-first productivity app",
+    "url": "https://linenbook.pages.dev/",
+    "summary": "Article URL: https://linenbook.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=51056390 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 02:01:44 +0000"
+  },
+  {
+    "id": "78881f69d36cd927",
+    "title": "Show HN: FilingPulse – Brier-calibrated SEC 8-K/FINRA MCP server in Rust",
+    "url": "https://filingpulse.neuramance.com/",
+    "summary": "Article URL: https://filingpulse.neuramance.com/ Comments URL: https://news.ycombinator.com/item?id=51056364 Points: 2 # Comments: 1",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 01:57:42 +0000"
+  },
+  {
+    "id": "07c9bf3383b68819",
+    "title": "Show HN: Brakvo, a programming language with Spanish and English keywords",
+    "url": "https://brakvo.pages.dev/",
+    "summary": "Article URL: https://brakvo.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=51056317 Points: 1 # Comments: 1",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 01:51:27 +0000"
+  },
+  {
+    "id": "1dfebbac1331d77c",
+    "title": "Show HN: B-gres a PostgreSQL client written in blood",
+    "url": "https://github.com/areai51/b-gres",
+    "summary": "I could never find a lightweight Postgres client that I could use for local development so we landed up building one with blood. the dmg package is under 2 MB Comments URL: https://news.ycombinator.com/item?id=51055506 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 00:15:24 +0000"
+  },
+  {
+    "id": "8b2468fbb4d14462",
+    "title": "Show HN: A map/timeline showing people groups alive at the same time",
+    "url": "https://humantimelineproject.pages.dev/",
+    "summary": "I've always found it fascinating to think about timeline of the history of our species, especially as it relates to our movement on the world map, for example which civilizations existed at the same time, while likely being unaware of each other (in most cases). To help illustrate this, I created a free and open source map/timeline where you can pick any year and see who was living where. No ads,…",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 00:15:13 +0000"
+  },
+  {
+    "id": "a5f6dc005e2875ad",
+    "title": "Show HN: Boardroom – carrom, chess, checkers and backgammon in the browser",
+    "url": "https://boardroomplay.com/",
+    "summary": "I've been working on Boardroom, a browser site for playing carrom, chess, checkers and backgammon with friends or the computer. It's free, and you can start without signing up. I'd appreciate feedback on the experience. Comments URL: https://news.ycombinator.com/item?id=51055448 Points: 2 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 00:08:18 +0000"
+  },
+  {
+    "id": "707d543078c06c3d",
+    "title": "Show HN: Dex Defense – Pixel-art tactical tower defense for web and Android",
+    "url": "https://gamercity.io/juegos/dex-defense",
+    "summary": "Article URL: https://gamercity.io/juegos/dex-defense Comments URL: https://news.ycombinator.com/item?id=51055334 Points: 3 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 23:56:28 +0000"
+  },
+  {
+    "id": "2614bed02f98c82e",
+    "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+    "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+    "summary": "Article URL: https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/ Comments URL: https://news.ycombinator.com/item?id=51055323 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 23:54:59 +0000"
+  },
+  {
+    "id": "7b9e3504750456b7",
+    "title": "Show HN: VibeCheck – Outside health check for vibe-coded web apps",
+    "url": "https://vibecheckai.com.au",
+    "summary": "Article URL: https://vibecheckai.com.au Comments URL: https://news.ycombinator.com/item?id=51055298 Points: 1 # Comments: 0",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 23:51:24 +0000"
+  },
+  {
+    "id": "7e71f33a6c57b50d",
+    "title": "Show HN: I built a browser from scratch in blood",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "summary": "Article URL: https://github.com/context-dot-dev/blood-browser Comments URL: https://news.ycombinator.com/item?id=51055207 Points: 10 # Comments: 2",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 23:41:33 +0000"
+  },
+  {
+    "id": "d9a252cf0776887f",
+    "title": "Show HN: KVMate, a Mac App for the KVM Built (AMT) into Some Intel PCs",
+    "url": "https://kvmate.s7i.dev/",
+    "summary": "Many business/pro PCs have Intel AMT, which can show you the screen, take keyboard input and control the power over the network, even in BIOS setup or when the OS won't boot. I have an HP with AMT as a home server and wanted a native Mac app for it. KVMate began as a port of MeshCommander. The protocol code is now Swift, with no third-party packages. Several ideas also came from QuMesh, which run…",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 23:36:05 +0000"
+  },
+  {
+    "id": "106dccaba6d71226",
+    "title": "Show HN: Xrpc.sh – Zero-KYC multi-chain RPC with MCP (21 tools), L402, and x402",
+    "url": "https://xrpc.sh/",
+    "summary": "Article URL: https://xrpc.sh/ Comments URL: https://news.ycombinator.com/item?id=51054896 Points: 1 # Comments: 1",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 23:06:17 +0000"
+  },
+  {
+    "id": "958bf970b5c7d247",
+    "title": "Show HN: Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac",
+    "url": "https://github.com/blaneart/chatporteur",
+    "summary": "hi HN, there is a boom in inference engines and i decided to build one fully specialized on Mistral models. It runs Nano (95B) and Flash (422B), supports images and uses Voxtral for speech recognition. I also really like the idea of using LoRA adapters so specialise models for specific domains, so spent some time to integrate it into the app in a nice way. I followed some ideas from multiple sour…",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 22:35:29 +0000"
+  },
+  {
+    "id": "999eb5ae923e0b09",
+    "title": "Show HN: Mouser - Rust reimplementation of libratbag",
+    "url": "https://github.com/linuxgirltech/mouser_rs",
+    "summary": "Article URL: https://github.com/linuxgirltech/mouser_rs Comments URL: https://news.ycombinator.com/item?id=51054641 Points: 2 # Comments: 1",
+    "source_id": "hn-show",
+    "source_name": "HN Show HN",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 22:32:40 +0000"
+  },
+  {
+    "id": "f1e557565fda9b5b",
+    "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+    "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
+    "summary": "Article URL: https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/ Comments URL: https://news.ycombinator.com/item?id=51055909 Points: 3 # Comments: 0",
+    "source_id": "hn-cursor-vibe",
+    "source_name": "HN: Cursor / vibe coding",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Sat, 26 Dec 2026 00:59:14 +0000"
+  },
+  {
+    "id": "04d9e5d22b5e368f",
+    "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+    "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+    "summary": "TL;DR: * 1M wikipedia articles stored on-device * Apple Foundation Model or Gemma 4 on-device AI * agent has access to the on-device wikipedia search Works fully offline, no account creation, no tracking, no in-app purchases Hey everyone! A few days ago I wondered what the current state of local models for the iPhone is. While we had many big model releases in the last weeks and months it unfortu…",
+    "source_id": "hn-cursor-vibe",
+    "source_name": "HN: Cursor / vibe coding",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 21:23:34 +0000"
+  },
+  {
+    "id": "fdfbe4555eb9a504",
+    "title": "Show HN: Software-factory, a Claude agent line where code decides what is done",
+    "url": "https://github.com/itguruhaseeb/software-factory",
+    "summary": "Article URL: https://github.com/itguruhaseeb/software-factory Comments URL: https://news.ycombinator.com/item?id=51053628 Points: 3 # Comments: 0",
+    "source_id": "hn-cursor-vibe",
+    "source_name": "HN: Cursor / vibe coding",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 20:38:47 +0000"
+  },
+  {
+    "id": "453438652b135126",
+    "title": "A local dashboard for Claude Code sessions",
+    "url": "https://github.com/mkh01/agent-supervisor",
+    "summary": "Article URL: https://github.com/mkh01/agent-supervisor Comments URL: https://news.ycombinator.com/item?id=51053421 Points: 4 # Comments: 0",
+    "source_id": "hn-cursor-vibe",
+    "source_name": "HN: Cursor / vibe coding",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 20:20:45 +0000"
+  },
+  {
+    "id": "3833e62dbe010510",
+    "title": "Overcoming the Solo Founder Problem: Lonely Coding-What do you do while waiting?",
+    "url": "https://www.indiehackers.com/post/overcoming-the-solo-founder-problem-lonely-coding-7R7cWpAKXqa0EKTi7QXj",
+    "summary": "Article URL: https://www.indiehackers.com/post/overcoming-the-solo-founder-problem-lonely-coding-7R7cWpAKXqa0EKTi7QXj Comments URL: https://news.ycombinator.com/item?id=51050954 Points: 5 # Comments: 0",
+    "source_id": "hn-solo-revenue",
+    "source_name": "HN: solo founder revenue",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "Fri, 25 Dec 2026 16:19:01 +0000"
+  },
+  {
+    "id": "0d85744073aa44b7",
+    "title": "Hunted Space 3",
+    "url": "https://www.producthunt.com/products/hunted-space",
+    "summary": "Your Product Hunt HQ: early stats, insights and dashboards Discussion | Link",
+    "source_id": "producthunt",
+    "source_name": "Product Hunt",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-15T07:10:23-08:00"
+  },
+  {
+    "id": "101760f18991cee5",
+    "title": "AFK-surf/monoid",
+    "url": "https://github.com/AFK-surf/monoid",
+    "summary": "Join Claude Code, Codex, Cursor & 12 more coding agents across all your machines. Local-first P2P hub for desktop, mobile, Slack & Feishu.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-25T05:38:03Z"
+  },
+  {
+    "id": "ddb27efac08f7ba3",
+    "title": "mimzyflow/steerlatch-mcp",
+    "url": "https://github.com/mimzyflow/steerlatch-mcp",
+    "summary": "Remote MCP server: let ChatGPT, Claude, Claude Code, Cursor or Codex work on your own Mac, Windows PC or Linux computer, with a STOP button.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-25T00:55:29Z"
+  },
+  {
+    "id": "d06a386260e08557",
+    "title": "mohemohe/paseo-rs",
+    "url": "https://github.com/mohemohe/paseo-rs",
+    "summary": "Orchestrate multiple coding agents from desktop as Rust",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-18T09:55:45Z"
+  },
+  {
+    "id": "c8f81ad6475e57eb",
+    "title": "Mohammed-Ashour/fresh_start",
+    "url": "https://github.com/Mohammed-Ashour/fresh_start",
+    "summary": "",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-10-11T13:20:10Z"
+  },
+  {
+    "id": "4edd70b4439b486b",
+    "title": "lorendw7/lorendw7.github.io",
+    "url": "https://github.com/lorendw7/lorendw7.github.io",
+    "summary": "Personal homepage and portfolio (Software Engineer, Backend & AI/ML) — resume, projects, skills and contact info, built with plain HTML/CSS/vanilla JS and deployed on GitHub Pages.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-11-08T06:10:30Z"
+  },
+  {
+    "id": "668c49624b729489",
+    "title": "buttercannfly/awesome-ai-tools",
+    "url": "https://github.com/buttercannfly/awesome-ai-tools",
+    "summary": "Live-verified directory of open-source AI apps, automation platforms & indie AI tools — dead-link-free, weekly star velocity, searchable UI & RSS.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-25T08:53:42Z"
+  },
+  {
+    "id": "fa418b3fc269f800",
+    "title": "frogboy5/fisch-macro-wayland",
+    "url": "https://github.com/frogboy5/fisch-macro-wayland",
+    "summary": "Fisch macro working on linux",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T01:52:24Z"
+  },
+  {
+    "id": "7d65aa2b4ab3981f",
+    "title": "0xNyk/awesome-hermes-agent",
+    "url": "https://github.com/0xNyk/awesome-hermes-agent",
+    "summary": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T00:42:31Z"
+  },
+  {
+    "id": "a170e24a747404b3",
+    "title": "yazicmert/Artifacts-Atlas",
+    "url": "https://github.com/yazicmert/Artifacts-Atlas",
+    "summary": "Know which AI session made a file before you delete it.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-23T17:28:48Z"
+  },
+  {
+    "id": "1946041589346692",
+    "title": "goemon-labs/pixel-grove",
+    "url": "https://github.com/goemon-labs/pixel-grove",
+    "summary": "Zero images. 30,000 animated pixel art sprites in pure JS (6,000 subjects x 5 styles, CC0)",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T03:43:15Z"
+  },
+  {
+    "id": "53f71aab3c984ba5",
+    "title": "DareDev256/portfolio-os",
+    "url": "https://github.com/DareDev256/portfolio-os",
+    "summary": "OS-style portfolio website in the browser, the source of jamesdare.com: Passion OS at /os has draggable windows, GPU glass, a Three.js lock screen, a command palette and client-side routing. Vanilla JS with no UI framework, Vite as the only build step.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-11-15T21:53:04Z"
+  },
+  {
+    "id": "70bdfd79c93591e2",
+    "title": "joken007/quark-pan-resources",
+    "url": "https://github.com/joken007/quark-pan-resources",
+    "summary": "夸克网盘资源库｜学习教育·技能·阅读·AI 等分类的精选资源，全部实测转存、链接可用；不含他人付费课程与盗版网文。Telegram 频道每天更新 10+ 条带封面资源：https://t.me/kuake0007",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-22T07:54:57Z"
+  },
+  {
+    "id": "5a6c94618822fd43",
+    "title": "Clamepending/swish",
+    "url": "https://github.com/Clamepending/swish",
+    "summary": "Find a time with friends: your AI makes one link, they tap what works. MCP server + REST API.",
+    "source_id": "github-vibe-coding",
+    "source_name": "GitHub: vibe coding / built with cursor",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-23T06:11:57Z"
+  },
+  {
+    "id": "e815d94b5f35495f",
+    "title": "[分享创造] 开源了一个本地优先的个人 AI 助理，把邮件、日程、行程和账单放在了一起",
+    "url": "https://www.v2ex.com/t/1267758#reply0",
+    "summary": "同一笔酒店订单，在邮箱里是封确认信，在日历里占了两晚，在信用卡账单里是笔支出，出差回来还得找发票。最麻烦的是改签或退款之后，得挨个翻一遍，看看哪里还没改。 我们做了个开源项目叫 AI Assistant，想把这些散在不同 App 里的事放到一起处理。支持 macOS、iOS 和 Android，MIT 协议。 GitHub 源码 · 中文说明和运行方法 拿一次出差来说： 出发前 ，手机从邮件里提取航班、火车和酒店订单，按当地时间整理行程，可以导出到日历。早上看简报时，也能一起看今天的会和还没回的邮件。 开完会 ，把笔记整理成「谁答应了什么、什么时候交」，核对后再加到待办。Mac 上还能把跟进提醒挂回原邮件，区分是我欠别人一个回复，还是在等对方回信。 回来对账 ，手机在本机识别付款截图。月底再导入银行流水时，按流水号、日期、商户和金额找重复项，发票下个月才到也能关联到原来的消费。还能按币种…",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "sideline-pain-opportunity"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T03:39:29Z"
+  },
+  {
+    "id": "c3db1913a497ce21",
+    "title": "[OpenAI] chatgpt 客户端的 codex 模式，怎么把我的网页对话全合过来了？？",
+    "url": "https://www.v2ex.com/t/1267744#reply3",
+    "summary": "？？ 那我没进项目的工程得翻半天",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "sideline-pain-opportunity"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T02:35:25Z"
+  },
+  {
+    "id": "b093f9638a7f8c65",
+    "title": "[分享创造] [开源] 微子中枢 v0.7：11 种连接方式全球组网，远程桌面、Web 应用、终端、SSH、文件一处管，AI 工作流所需的应用一键部署",
+    "url": "https://www.v2ex.com/t/1267742#reply0",
+    "summary": "微子中枢是一套能全球组网的一体化路由，一个从应用、SSH、终端、文件到远程桌面都管、带精细权限的访问中枢，也是 AI 工作流所需应用的一键部署面板。你在家、在学校、高铁上、飞机上，都能连回自己的电脑，接着用上面的 DeepSeek、Codex、Antigravity、Claude Code 和远程桌面。 链接 GitHub： https://github.com/iffiX/neutrino 国内版： https://cnb.cool/iffi-X/neutrino 主站和安装： https://neutrinohub.net/ 在线演示： https://neutrinohub.net/demo/ 好用的话请务必给我个 Star！ 顺便宣传：胶子 同系列的胶子：强大又灵活的 Git LFS，存储由你选。 GitHub： https://github.com/iffiX/gluono 一…",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T02:27:54Z"
+  },
+  {
+    "id": "c243564cbb7fd3a9",
+    "title": "[分享创造] 分享 AirPane：类似于 Airdrop, 浏览器版 P2P 文件/文件夹传输 & 手机连电脑工具（免装 App、免登录）",
+    "url": "https://www.v2ex.com/t/1267739#reply0",
+    "summary": "不装 App、不登录、文件不经过服务器。 • 同 Wi-Fi 自动发现，拖到头像即传；跨网扫码直连 • 无损传原图、大文件、整文件夹 &amp; 剪贴板 • 手机还能秒变电脑的手写签名板和扫码枪 新电脑装机、用客户或借用电脑时救急 更多一点场景想像场景，直接通过手机拍照，传给电脑，顺便压缩，裁剪，很多网站上传资料，限制了格式，大小 https://panetool.com/airpane",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "sideline-pain-opportunity"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T01:56:32Z"
+  },
+  {
+    "id": "a56174ad43680fd0",
+    "title": "[分享发现] Rust + GPUI 的 Windows 原生 Mihomo 客户端 Weir",
+    "url": "https://www.v2ex.com/t/1267727#reply9",
+    "summary": "GitHub 的纯 Rust + GPUI 写的 Windows 原生 Mihomo 客户端 Weir，没有 Electron/WebView 仓库： https://github.com/weir9943/weir-clash 中文 README： https://github.com/weir9943/weir-clash/blob/main/README.zh-CN.md 下载页： https://weir9943.github.io/weir-clash",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "sideline-pain-opportunity"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-26T00:01:07Z"
+  },
+  {
+    "id": "5130f0f8fd8977b8",
+    "title": "[问与答] 中转、代充业务的客户沟通，用什么工具比较稳？",
+    "url": "https://www.v2ex.com/t/1267725#reply0",
+    "summary": "海外支付、账号交易、号池、成品号、USDT、虚拟卡这些事，平时用什么联系？ 微信、QQ 会不会封号？要不要单独准备小号？",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "sideline-pain-opportunity"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-25T23:49:42Z"
+  },
+  {
+    "id": "f4e5d119507ecf84",
+    "title": "[分享创造] 分享下我在 macOS 上用 which-key like 管窗口的日常工作流",
+    "url": "https://www.v2ex.com/t/1267712#reply0",
+    "summary": "在 macOS 上折腾全键盘操作久了，基本都会撞上两堵墙： 第一堵是 快捷键冲突打地鼠 。Cursor / VS Code、iTerm2、Chrome DevTools、输入法再加上各种效率工具，几乎把常见的双修饰键都占满了；为了不撞车只能往上叠 ⌃⌥⌘ + 某键 ，按起来手指像鹰爪一样拧着。 第二堵是 Hyper Key 的记忆上限 。以前我也试过用 Karabiner 把 CapsLock 改成 ⌃⌥⇧⌘ （Hyper），搭配 Hammerspoon 绑一堆动作。前 6~8 个高频键确实很爽，但一旦绑到十五六个以后——比如「把窗口甩去左屏」「两窗互换」「四角贴靠」「临时把挡路窗口收起来」这种一天只用三五次的低频动作，隔两天就忘了到底是 Hyper + S 还是 Hyper + W ，最后手还是默默伸向了触控板。 后来借了 Neovim which-key / Spacemacs 的思…",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-25T15:03:59Z"
+  },
+  {
+    "id": "a5abd04ed181d19b",
+    "title": "[推广] [开源] kiro 掉 claude 模型 改了几天的 Kiro 反代，多号连跑 30 多小时没掉，缓存 90%或者自定义",
+    "url": "https://www.v2ex.com/t/1267707#reply1",
+    "summary": "改了好几天，把 Kiro 掉 claude 模型解决了好像 开出来给兄弟们测一测。 现在的情况 我自己挂了好几个号，连续跑了 30 多个小时，一个没掉包括万分号可以跑满 可以导入 CC Switch 用，也可以直接当中转接 Claude Code / Codex 能干什么 授权自己的 Kiro 号：Google / GitHub 登录、Builder ID、IdC 都行，也能一键导入 Kiro Account Manager 导出的 JSON 号只给你自己用，按用户隔离，别人调度不到 可以挂自己的代理 IP，每个号单独选走代理还是直连 自己建 Key，看用量和水位线 接口：Anthropic /v1/messages ，OpenAI /v1/chat/completions 和 /v1/responses 怎么测 还没开放注册，回帖留个用户名，我手动给你开号 打开 https://kir…",
+    "source_id": "v2ex-latest",
+    "source_name": "V2EX 最新",
+    "topics": [
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": "2026-12-25T14:50:14Z"
+  },
+  {
+    "id": "1227c996201e00ac",
+    "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
+    "url": "https://www.v2ex.com/t/1267570",
+    "summary": "今早公司开了一次会，我们公司本身就是一家小公司。 目前主做硬件集成 和软件开发，工厂智能制造，化工，能源行业都有涉及， 但是回款很难，今年做的几个项目都不好回款，目前老板说已经准备起诉了。 关键是现在大模型的能力非常强，之前的客户，现在稍微懂点业务的，都能用 workbuddy 自己搞出来小系统了 虽然不是很完美，但是强在人家懂业务，做出来的东西非常贴合自己的工厂使用习惯。 那作为研发公司，软件公司，你还能提供什么价值？ 业务 你没人家懂，技术又不值钱，人家也能用 AI 工具做出来了，而且都踏马迭代了。 2026 年都已经这样了。 2027 年我估计直接就完了。 各位锻炼身体，准备铁人三项吧。 不开玩笑。",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": 1798246537
+  },
+  {
+    "id": "73b66b495e56dfae",
+    "title": "被告知评优取消，有点难受",
+    "url": "https://www.v2ex.com/t/1267534",
+    "summary": "刚才 HR 发消息通知，因为今年迟到次数太多，绩效评优被取消了（年终奖翻倍+额外年假）。 我看了下考勤记录，今年迟到 10 次。因为是骑小电驴通勤，基本都是下雨迟到的，而且迟到时间绝大多数在 2 分钟之内。 本来是可以用年假抵的，前几年我和同事都是这么做的。但是今年因为突发事件，再加上预留了国庆旅游的假期，年假很早就用完了。一开始觉得迟到了扣全勤奖也就认了，没想到还跟绩效挂钩。 自认为今年工作做得不错，直属领导和部门领导都给了较高的绩效，没想到因为考勤取消了。",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": 1798171768
+  },
+  {
+    "id": "d6698a5566a194a8",
+    "title": "有哪些第三方平台购买 deepseek token 值得推荐?",
+    "url": "https://www.v2ex.com/t/1267566",
+    "summary": "一直在用 deepseek，一个月下来也得几百块消费，我看到有人写过 opencode 我没用过不知道怎么样，还有哪些第三方的平台值得推荐吗?",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": 1798178272
+  },
+  {
+    "id": "fdb83a2de667b512",
+    "title": "我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码",
+    "url": "https://www.v2ex.com/t/1267636",
+    "summary": "### 前言 先祝大家圣诞节和周末快乐！ 之前重心主要是 macOS 和 Windows，后面发现还是手机端用户多，后续打算重视起来，当前安卓端应该还有一些小问题，还请见谅，后续会持续迭代优化。 下个版本新功能预告：原生 HDR、学习模式支持日语、飞牛影视、服务器线路（支持自动切换） ![](https://play-lh.googleusercontent.com/pcsb/AEecphYaJFwnc91CUEs1lrqCBxE9imU08JYLArQHftxAIxTcYZLurEV-Nx99U4E_7vQBUJeSRcMnLb4xOHV-9SLe5fCVLr_3ffo=w5120-h2880-rw) ### 送码 前 20 个评论区发送邮箱地址，我会直接发送兑换码 然后是抽 20 个码，评论区回复即可（前 20 个不再参与），抽中的 v 友需要提供下邮箱地址 如果发现功能 bug（公…",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": 1798188398
+  },
+  {
+    "id": "cf03aa17e9acacc2",
+    "title": "关于个人的一些内容",
+    "url": "https://www.v2ex.com/t/1267650",
+    "summary": "先说一下自己的情况：性别男，已经马上 30 岁了。 至今没有谈过一次恋爱，如今岁数大了，天天被催婚，但是相亲多年，相了几十个还是一个没成。也算是挺失败的，其实我也很想找一个，但是之前因为身体的原因错过了不少个。 我觉得自己性功能不行，我从小学五年级（大概十一二岁）开始就第一次手淫了，到现在也有快二十年了。 小学初中高中甚至到了大学阶段其实都不算频繁，最多一周可能两三次。但是因为一些错误的知识导致我从高中开始就感觉自己不行了，其实那时候应该是正常的，但是看多了，和自己一对比，老是感觉自己不行。那时候有一个女的还挺喜欢我，我们呢时候也在试着交往，但是后面就是因为这个原因我一直没敢跟女的确定，这个也就不了了之了。 出了大学，我在外面工作，最开始其实也还好， 但是自从自己出去住之后，频率越来越高，而且加上经常久坐熬夜，现在的确是真的不行了。 所以至今为止，我并没有发生过真正的恋爱关系，也没有过真…",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": 1798246599
+  },
+  {
+    "id": "66811d02aad98b65",
+    "title": "公司 All in AI 后，一切变得光怪陆离。",
+    "url": "https://www.v2ex.com/t/1267622",
+    "summary": "All in AI 后，常常是这样： 同事发过来的需求是 AI 的一个回答的截图/文档，或者就是直接把 AI 的回答复制发给我（又臭又长有时候我真的看都不想看），教我怎么对接； 我麻了，把需求截图/文档发给 AI 搞，AI 拉完，我也回复同事一张 AI 的截图/文档，这事就算搞完。 每次做这类事情时，跟 AI 说完需求后我都会加一句「做完后告诉我怎么回复同事，怎么让同事验证」。哎，，， 感觉现在也就靠人和人的分工撑着这些交流，每个人都有一个 AI 在做事，人成了整个系统的传话筒；也许以后会去掉人操作的这部分，整个系统让 AI 接管，AI 做需求自己对齐自己…… 突然想起以前很流行的微服务架构，为了解耦把复杂单体系统拆分，而在 AI 面前，再复杂的单体系统也只是费点 token 的事情，又从微服务整合？",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": 1798186700
+  },
+  {
+    "id": "653618b38eee7381",
+    "title": "做了一个工位养生 app。送码",
+    "url": "https://www.v2ex.com/t/1267623",
+    "summary": "程序员们是久坐的群体，苦于找不到合适的工位轻锻炼 app，然后我让 AI 快速搓了一个。 APP 名字「松一拍」，英文名「Mellow Minute」 这是一款面向工位场景的 1 分钟轻运动 App，适合久坐、午饭后和下午犯困时做一点温和的动作。动作、节拍、练习记录和提醒都在设备上运行。 演示： ![活动 GIF](https://kojirecipe-tokyo-media.oss-ap-northeast-1.aliyuncs.com/9e0acdaae642e6858bee45bbceb02ae3.gif) 已经上架 apple store。 这次送 30 个 Pro 永久会员 Apple 兑换码，想找一些真实用户试用后给反馈。兑换码来自 App Store Connect 的同一批次，每个代码只能使用一次。先到先得！ 8F4XR3E8HJKTJ6H8L7 3A7K8RFHMXJH…",
+    "source_id": "agent-reach-v2ex-hot",
+    "source_name": "V2EX 热帖 API",
+    "topics": [
+      "sideline-pain-opportunity",
+      "vibe-coding-commercial"
+    ],
+    "fetched_at": "2026-12-26T03:47:14.253582+00:00",
+    "published": 1798187192
+  }
+]
