@@ -1,0 +1,2204 @@
+{
+  "generated_at": "2027-01-02T02:28:47.113989+00:00",
+  "week": "2026-W53",
+  "period_days": 7,
+  "source_files": [
+    "2026-12-27.json",
+    "2026-12-28.json",
+    "2026-12-29.json",
+    "2026-12-30.json",
+    "2026-12-31.json",
+    "2027-01-01.json"
+  ],
+  "totals": {
+    "raw_items": 331,
+    "clusters": 331,
+    "multi_source_clusters": 0,
+    "selected": 80
+  },
+  "selected_by_topic": {
+    "AI 做游戏": 30,
+    "副业机会 · 痛点": 25,
+    "Vibe Coding 商业化": 34
+  },
+  "clusters": [
+    {
+      "title": "sebakine/2d-gamedev-architect-skill",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 29,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/sebakine/2d-gamedev-architect-skill"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "sebakine/2d-gamedev-architect-skill",
+          "url": "https://github.com/sebakine/2d-gamedev-architect-skill",
+          "summary": "2D GameDev Architect (GDA) by sebakine — Open-source AI skill for 2D and 2.5D game development with Godot 4, Unity, Phaser, KAPLAY and Bevy. Offline Rust CLI and MCP for Claude Code, Codex, Cursor, Antigravity, Windsurf and Gemini CLI.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-31T03:31:12Z"
+        }
+      ]
+    },
+    {
+      "title": "mifsopo1/MifBridge-Community",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 24,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/mifsopo1/MifBridge-Community"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "mifsopo1/MifBridge-Community",
+          "url": "https://github.com/mifsopo1/MifBridge-Community",
+          "summary": "MCP server for Unreal Engine, Blender, Unity, Roblox Studio and Godot: Claude or any AI assistant works in the editor you have open, and every change is read back and checked.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-29T02:49:14Z"
+        }
+      ]
+    },
+    {
+      "title": "mifsopo1/MifBridge-Field-Manual",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 20,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/mifsopo1/MifBridge-Field-Manual"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "mifsopo1/MifBridge-Field-Manual",
+          "url": "https://github.com/mifsopo1/MifBridge-Field-Manual",
+          "summary": "Building Games With AI Agents: a free book on running AI agents in Unreal Engine, Blender, Unity, Roblox Studio, Godot and UEFN with MifBridge. PDF, EPUB and an AI edition. CC BY-NC-ND 4.0.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-22T05:32:49Z"
+        }
+      ]
+    },
+    {
+      "title": "[分享创造] 用 Tauri 2 + Rust 写了款本地离线 PDF 工具箱 KiwiDoc：24 项功能 + 本地 ONNX AI + 内置 MCP",
+      "topics": [
+        "副业机会 · 痛点",
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity",
+        "vibe-coding-commercial"
+      ],
+      "score": 20,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1269186#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[分享创造] 用 Tauri 2 + Rust 写了款本地离线 PDF 工具箱 KiwiDoc：24 项功能 + 本地 ONNX AI + 内置 MCP",
+          "url": "https://www.v2ex.com/t/1269186#reply0",
+          "summary": "最近一直在折腾一件事：用 Tauri 2 + Rust 写了一个 100% 本地离线运行的跨平台 PDF 工具箱 KiwiDoc ， 一、为什么自己重造一个 PDF 工具 平时处理 PDF 其实逃不开三个槽点： 隐私不敢传云端 ：像合同、发票、标书、证件扫描件这类文件，每次只是想压缩一下体积、合并几页或者遮掉手机号，都得上传到第三方在线网站。尤其是脱敏场景，为了隐藏身份证号先把完整原件传给别人服务器，逻辑上就挺别扭。 传统客户端太重或订阅太贵 ：Acrobat 动辄几个 GB，按年订阅价格对个人开发者不友好；不少国产 PDF 软件又习惯弹广告、推会员、按 OCR 页数单独计费。 本地 AI 和 AI Agent 脱节 ：现在日常已经在用 Claude Code、Cursor、Codex 处理本地工作流，但一让 Agent 帮我整理文件夹里几十份 PDF，它只能临时写段 pypdf 或 p…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-31T16:26:09Z"
+        }
+      ]
+    },
+    {
+      "title": "vyn-7/Game-Forge",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 19,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/vyn-7/Game-Forge"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "vyn-7/Game-Forge",
+          "url": "https://github.com/vyn-7/Game-Forge",
+          "summary": "Local AI game asset, Blender 3D/VFX, 2D sprite, and Roblox Studio production toolkit with rigged 3D libraries, multimodal MCP server, Luau kits, and 17 agent skills.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-29T19:26:31Z"
+        }
+      ]
+    },
+    {
+      "title": "laaielichter/bouldercat-engine",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 18,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/laaielichter/bouldercat-engine"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "laaielichter/bouldercat-engine",
+          "url": "https://github.com/laaielichter/bouldercat-engine",
+          "summary": "Free game engine for AI coding agents: make, test, play and export games from one command, with JSON answers. MCP server included. Based on Godot 4.8.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-30T02:54:20Z"
+        }
+      ]
+    },
+    {
+      "title": "rickytheoldtree/unity-ui-import",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 15,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/rickytheoldtree/unity-ui-import"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "rickytheoldtree/unity-ui-import",
+          "url": "https://github.com/rickytheoldtree/unity-ui-import",
+          "summary": "AI skill for Claude Code and Codex that turns PSD files, H5 motion demos and sprites into Unity UI (UGUI): slicing, duplicate check, prefabs, visual diff. No Photoshop or Unity package needed. | PSD 转 Unity UI 的 AI skill：切图、查重、搭界面、还原动效",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-30T03:47:21Z"
+        }
+      ]
+    },
+    {
+      "title": "jkrr188/Game-Creation-Hub",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 15,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/jkrr188/Game-Creation-Hub"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "jkrr188/Game-Creation-Hub",
+          "url": "https://github.com/jkrr188/Game-Creation-Hub",
+          "summary": "🎮 Say what you want to play, then play it. Local AI game creation hub: chat with Claude Code, it builds your game in Unity 6 (HDRP). Ten games included: motocross, rally, shooters, board games & more. Open source, work in progress.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-31T18:01:27Z"
+        }
+      ]
+    },
+    {
+      "title": "[分享创造] 用 Rust + GPUI 写了个桌面客户端，将接口文档变成 AI 能按需查询的 MCP",
+      "topics": [
+        "副业机会 · 痛点",
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity",
+        "vibe-coding-commercial"
+      ],
+      "score": 15,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1269002#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[分享创造] 用 Rust + GPUI 写了个桌面客户端，将接口文档变成 AI 能按需查询的 MCP",
+          "url": "https://www.v2ex.com/t/1269002#reply0",
+          "summary": "相信大家已经都用 AI 去写前端了，那么对接接口文档的时候，如何精准又节省 token 地将接口文档给到 agent 呢？ 让 AI 写接口对接代码时，得先让它看到接口文档。但 OpenAPI 文档往往很大，Stripe 那份去掉空格和换行还有 93 万 tokens，根本塞不进上下文。 所以我做了 AgentFox：导入 OpenAPI / Swagger 文档，得到一个 MCP 地址，Claude Code、Codex、Cursor 这类工具连上之后，先搜索，再只读需要的那个接口。 上面是实测数据，MCP 工具本身的说明另占约 1,700 tokens。接口很少的话用不上它，直接把文档贴给 AI 就行。 客户端 网页版读不到 localhost 和内网的文档，所以又做了 Mac 和 Windows 客户端，用 Rust 和 GPUI（Zed 编辑器背后的界面框架）写的： 没有 Ele…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-31T03:17:13Z"
+        }
+      ]
+    },
+    {
+      "title": "brutalstein/zoawu",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 14,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/brutalstein/zoawu"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "brutalstein/zoawu",
+          "url": "https://github.com/brutalstein/zoawu",
+          "summary": "Local-first AI game studio: describe a game, get an editable Unreal or Unity project that was built and play-tested on your own computer",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-23T10:07:07Z"
+        }
+      ]
+    },
+    {
+      "title": "DevEloLin/chinese-indie-vibe-coding",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 14,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/DevEloLin/chinese-indie-vibe-coding"
+      ],
+      "sources": [
+        "github-vibe-coding"
+      ],
+      "items": [
+        {
+          "title": "DevEloLin/chinese-indie-vibe-coding",
+          "url": "https://github.com/DevEloLin/chinese-indie-vibe-coding",
+          "summary": "中国独立开发者 Vibe Coding 项目列表 · 分享大家都在做什么｜面向中文、面向中国独立开发者，收录用 AI 编程(Cursor / Claude Code / Codex / Copilot)做出来的独立产品，人人可投稿。A community-curated list of products vibe-coded by Chinese indie developers.",
+          "source_id": "github-vibe-coding",
+          "source_name": "GitHub: vibe coding / built with cursor",
+          "published": "2026-12-26T16:11:00Z"
+        }
+      ]
+    },
+    {
+      "title": "[分享创造] 做了一个网站导航站 SiteRoam，想找回以前逛互联网的感觉，欢迎提交自己的作品",
+      "topics": [
+        "副业机会 · 痛点",
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity",
+        "vibe-coding-commercial"
+      ],
+      "score": 14,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1269219#reply2"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[分享创造] 做了一个网站导航站 SiteRoam，想找回以前逛互联网的感觉，欢迎提交自己的作品",
+          "url": "https://www.v2ex.com/t/1269219#reply2",
+          "summary": "不知道大家有没有这种感觉，现在互联网的内容越来越多，但自己每天打开的网站却越来越少。 以前还会通过友情链接、个人博客、导航站，发现一些有趣的小众网站。现在大部分时间都在几个固定的 App 和网站之间切换。 于是我自己做了一个网站导航站，叫 SiteRoam。 https://siteroam.app/ 目前收录了 168 个网站，覆盖 41 个分类，包括： AI 工具、开发者工具、开源项目 独立开发者的 SaaS 产品 个人博客、社区论坛 网页游戏、休闲娱乐 设计、教育、生活、旅行等实用网站 做这个网站的过程中，也发现了一些挺有意思的作品，比如把各种形状的猫咪塞进箱子的益智游戏，还有模拟经营马来西亚夜市摊位的网页游戏。 这种偶然发现一个有趣网站的感觉，也是我做 SiteRoam 的初衷。 目前支持免费提交自己的网站。 如果你正在做独立开发，无论是刚上线的小工具、开源项目、个人博客，还是周…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2027-01-01T03:14:02Z"
+        }
+      ]
+    },
+    {
+      "title": "[分享创造] [双端公测] 鼠算 Shusuan：用原生 Swift + Kotlin 写了个安静克制的个人记账软件，纯离线免登录可用，公开了备份格式与独立解密工具",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 14,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268983#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[分享创造] [双端公测] 鼠算 Shusuan：用原生 Swift + Kotlin 写了个安静克制的个人记账软件，纯离线免登录可用，公开了备份格式与独立解密工具",
+          "url": "https://www.v2ex.com/t/1268983#reply0",
+          "summary": "大家好，我是鼠叔，一名独立开发者。 最近这段时间，我一直在埋头打磨一款叫「 鼠算（Shusuan） 」的个人记账应用——把这些年记账憋在心里最顺手的想法，全都不将就地做了出来。趁着 12 月 31 日跨年节点，iOS 与 Android 双端公测版终于都打磨到了自己敢拿出来见人的状态，发到 /go/create 请各位 V 友体验挑刺。 为什么要重新写一个记账 App？ 我自己记账很多年，痛点一直很具体： 国内不少老牌记账软件越做越重，开屏广告、借贷导流、理财社区塞满屏幕；而一些极简记账工具又往往只支持单平台，或者遇到外卖/商超凑单满减、月底固定扣费预留这些高频国内消费场景时不够顺手。 所以我决定老老实实从头写一套干净、长久、双端体验一致的记账工具： 双端纯原生开发，干净跟手 iOS 端使用原生 Swift / SwiftUI ，Android 端使用原生 Kotlin / Jetpac…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-31T02:49:33Z"
+        }
+      ]
+    },
+    {
+      "title": "[分享创造] 用开源可商用组件拼了两套本地工具：零 AI 畸变电商出图（rembg）+ 公开网页转表格（Crawl4AI），分享 CPU 实测与合规避坑",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 14,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1269173#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[分享创造] 用开源可商用组件拼了两套本地工具：零 AI 畸变电商出图（rembg）+ 公开网页转表格（Crawl4AI），分享 CPU 实测与合规避坑",
+          "url": "https://www.v2ex.com/t/1269173#reply0",
+          "summary": "近期做副业自动化时，接连遇到两个很具体的工程痛点：一是电商商品图用生成式 AI 重绘容易把瓶身文字、Logo 和比例改变形；二是整理公开网页列表和详情页时，每次重写解析脚本、调分页和导出干净 Excel 太耗时间。 于是干脆基于开源可商用组件，把两套流程都做成了本地可复现的 Python CLI 工具。这里把真实 CPU 耗时、选型取舍和踩过的合规坑整理出来，供有类似需求的同学参考。 一、电商主图与详情页切片：原图直抠 + 模板排版，避开生成式畸变 思路很朴素：不动商品本体像素，只做本地透明抠图，再用 Pillow 按 YAML/JSON 配置自动合成 5 张主图（白底、场景渐变、卖点标签、规格参数等）以及 750px/790px 详情页长图和分段切片。 踩过的坑：开源抠图模型的商用许可雷区 很多人装完 rembg 就直接换各种权重，但实际逐个核对上游 GitHub LICENSE 原文…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-31T15:03:02Z"
+        }
+      ]
+    },
+    {
+      "title": "mickaelfree/BloodStudio",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 13,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/mickaelfree/BloodStudio"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "mickaelfree/BloodStudio",
+          "url": "https://github.com/mickaelfree/BloodStudio",
+          "summary": "Build Roblox games with AI agents. Give each agent a separate Rojo project, edit Luau through MCP or the CLI, and verify RBXL builds. Includes Jump Lab and reproducible RAM and throughput benchmarks. An experimental port of Rustudio to Blood.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-30T02:59:52Z"
+        }
+      ]
+    },
+    {
+      "title": "abolpv/kgs-project-connector",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 13,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/abolpv/kgs-project-connector"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "abolpv/kgs-project-connector",
+          "url": "https://github.com/abolpv/kgs-project-connector",
+          "summary": "Official developer integration toolkit for Kahroba Games Studio. Connect AI coding agents to KGS Project Manager through MCP for task tracking, progress reporting, and project collaboration.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2027-01-01T01:16:48Z"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 11,
+      "multi_source": false,
+      "urls": [
+        "https://chord.xerus.ai"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Multiplayer ADE for Teams Alignment",
+          "url": "https://chord.xerus.ai",
+          "summary": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for me to do sales , marketing , GTM etc. Foun…",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Mon, 28 Dec 2026 03:23:34 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 11,
+      "multi_source": false,
+      "urls": [
+        "https://omalled.com/projects/apps/uncraq/"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "url": "https://omalled.com/projects/apps/uncraq/",
+          "summary": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched. You can try it with WebGPU in…",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Tue, 29 Dec 2026 00:28:19 +0000"
+        }
+      ]
+    },
+    {
+      "title": "[酷工作] [远程兼职｜2500 元/月] QA 测试工程师 / QA Test Engineer（接受实习生）",
+      "topics": [
+        "副业机会 · 痛点",
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity",
+        "vibe-coding-commercial"
+      ],
+      "score": 11,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268711#reply3"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[酷工作] [远程兼职｜2500 元/月] QA 测试工程师 / QA Test Engineer（接受实习生）",
+          "url": "https://www.v2ex.com/t/1268711#reply3",
+          "summary": "关于我们 我们正在为一家海外 AI SaaS 创业团队寻找一位细心、负责，并对 AI 技术及软件测试感兴趣的伙伴。 产品已正式上线并拥有早期用户，主要面向全球 B2B 企业，提供 AI 驱动的企业软件及自动化解决方案。 你将参与真实 AI 产品的功能测试、版本迭代及质量保障工作，积累国际化 SaaS 产品的实际项目经验。 无论你是希望积累项目经验的在校学生、应届毕业生，还是正在寻找灵活远程兼职机会的初级测试工程师，都欢迎申请。 工作职责 负责 Web 应用核心功能及第三方应用集成的测试。 根据产品需求编写及维护测试用例。 使用 Jira 提交及跟进 Bug 报告，清晰描述复现步骤、预期结果及实际结果。 验证问题修复结果，执行回归测试，确保产品发布质量。 从用户角度提出产品体验及易用性方面的优化建议。 鼓励使用自动化测试工具提升测试效率。 任职要求 计算机、软件工程或其他编程相关专业，在读…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-30T02:49:52Z"
+        }
+      ]
+    },
+    {
+      "title": "Lordgrimz/roblox-game-template",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 10,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/Lordgrimz/roblox-game-template"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "Lordgrimz/roblox-game-template",
+          "url": "https://github.com/Lordgrimz/roblox-game-template",
+          "summary": "Roblox game template for VS Code and git: Rojo, strict Luau, Wally, React-Lua UI, ProfileStore player data, Jest-Lua tests, GitHub Actions CI and AI agent skills for Claude Code, Codex and Cursor.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-08T00:31:49Z"
+        }
+      ]
+    },
+    {
+      "title": "BuilderX-Club/PlayX-Anything",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 10,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/BuilderX-Club/PlayX-Anything"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "BuilderX-Club/PlayX-Anything",
+          "url": "https://github.com/BuilderX-Club/PlayX-Anything",
+          "summary": "🎮 Turn Anything into a Game. An open-source, AI-native game creation platform for Codex, Claude Code, Cursor and more. Transform ideas, memes, stories and real-world projects into playable 2D & 3D games. You direct the creativity. AI handles the rest.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-29T02:09:04Z"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 10,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/Spidertox-Labs/Antitox-vscode-extension"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
+          "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+          "summary": "AntiTox Code (formerly Intelli AI) VS Code extension is now live on the Marketplace. Claude Code, Codex, OpenCode and Antigravity inside VS Code with a real Linux terminal, phone connect to continue chats live, Windows/Mac/Linux, free and open source. Website: https://antitox-code.pages.dev Comments URL: https://news.ycombinator.com/item?id=51098777 Points: 1 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Tue, 29 Dec 2026 04:15:03 +0000"
+        }
+      ]
+    },
+    {
+      "title": "[推广] Codex / ChatGPT 预防降智本地客户端（Mac / Win）｜实测有效保满血｜50/月",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 9,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1267863#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[推广] Codex / ChatGPT 预防降智本地客户端（Mac / Win）｜实测有效保满血｜50/月",
+          "url": "https://www.v2ex.com/t/1267863#reply0",
+          "summary": "用 Codex / ChatGPT 老是莫名其妙被降智、代码能力断崖下跌？ 自用打磨的 本地防降智客户端 （支持 Mac / Windows），多号长期实测有效： 核心防降智方案 ：有效降低触发降智概率，长期保持满血状态，持续随官方策略更新。 满血状态一眼可见 ：自带无感监测，账号有没有被降智实时显示，不用瞎猜。 纯本地安全运行 ：不经过任何第三方中转，不托管账号，多账号独立隔离更安心。 上手极简 ：桌面图形界面，支持常用 AI 编程工具直接接入。 费用： 50 元 / 月 （按月激活码，首激活起算） 交易：支持闲鱼，先咨询了解清楚再下单 QQ 群： 1126056375 QQ： 215923000",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-26T14:20:09Z"
+        }
+      ]
+    },
+    {
+      "title": "[OpenAI] [开源] Skydive 频繁 Slow Connect？我做了个 Clash 节点稳定性监测工具",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 9,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268128#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[OpenAI] [开源] Skydive 频繁 Slow Connect？我做了个 Clash 节点稳定性监测工具",
+          "url": "https://www.v2ex.com/t/1268128#reply0",
+          "summary": "平时写 Java 的，用 Skydive 的时候老是遇到 Slow Connect ，就是网络连接很慢。因为我本身是通过代理节点去连的，既然当前这个节点很慢，我就想直观地看一下：拉长一段时间来看，到底哪些节点抖动最小、表现更稳？ 平时在客户端里点一下测速，只能看到那一瞬间的延迟，但实际用 Skydive 时，更在意的是节点在一段时间内稳不稳、有没有动不动飙延迟或失败。 干脆用 SwiftUI 给自己写了个 macOS 菜单栏工具 ClashPulse ，作为 Clash Party / Mihomo 的伴生工具，把节点的状态直观地展示出来。 先说清楚，这工具没法保证消除 Slow Connect 。探测结果只能作为代理节点到目标服务的连接质量参考，判断不了 Skydive 服务端本身的表现。它做的事情很单纯：既然要换节点，尽量别再凭感觉或者只看单次测速盲选。 大致怎么用 工具常驻菜单栏，…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-28T03:29:24Z"
+        }
+      ]
+    },
+    {
+      "title": "Trancity [Free] [Simulation] [Windows] [Android]",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 8,
+      "multi_source": false,
+      "urls": [
+        "https://soprotivlenie-bespolezno.itch.io/trancity"
+      ],
+      "sources": [
+        "itch-new-popular"
+      ],
+      "items": [
+        {
+          "title": "Trancity [Free] [Simulation] [Windows] [Android]",
+          "url": "https://soprotivlenie-bespolezno.itch.io/trancity",
+          "summary": "Перерождение легендарной Trancity на Unity",
+          "source_id": "itch-new-popular",
+          "source_name": "itch.io New & Popular",
+          "published": "Sat, 26 Dec 2026 16:58:08 GMT"
+        }
+      ]
+    },
+    {
+      "title": "Vernum-Projecten/wrensmith",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 8,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/Vernum-Projecten/wrensmith"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "Vernum-Projecten/wrensmith",
+          "url": "https://github.com/Vernum-Projecten/wrensmith",
+          "summary": "A game editor for Rust and Bevy, with your own AI tool (Claude Code, Codex or Antigravity) working inside it and Blender beside it. For Windows, macOS and Linux. Being built.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-30T00:33:21Z"
+        }
+      ]
+    },
+    {
+      "title": "PentolKeju/monster-hunt-ai",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 8,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/PentolKeju/monster-hunt-ai"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "PentolKeju/monster-hunt-ai",
+          "url": "https://github.com/PentolKeju/monster-hunt-ai",
+          "summary": "Unity and C# game AI case study exploring adaptive boss behavior, hunter coordination and tactical combat through 180 simulated matches.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-29T14:57:01Z"
+        }
+      ]
+    },
+    {
+      "title": "ziva-sh/ziva-agent-plugin-installer",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 8,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/ziva-sh/ziva-agent-plugin-installer"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "ziva-sh/ziva-agent-plugin-installer",
+          "url": "https://github.com/ziva-sh/ziva-agent-plugin-installer",
+          "summary": "Ziva installer for Godot: one small app for Windows, macOS and Linux that finds or downloads Godot, creates or opens a project and installs Ziva, the AI agent for the Godot editor. Works as a window or a command line with JSON output for scripts and AI agents. The installer's source code is public.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-31T04:07:05Z"
+        }
+      ]
+    },
+    {
+      "title": "[程序员] 公司内网如何用上 Claude Code",
+      "topics": [
+        "副业机会 · 痛点",
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity",
+        "vibe-coding-commercial"
+      ],
+      "score": 8,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1267877#reply2"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[程序员] 公司内网如何用上 Claude Code",
+          "url": "https://www.v2ex.com/t/1267877#reply2",
+          "summary": "01 我最终实现了什么 有一阵子，我上班最累的事，就是盯着 AI 干活。 一个我自己写只要一小时的功能，交给 AI，往往要花一上午，甚至一整天。 我还不敢走开，生怕它又改偏了。 可到了 12 月底，我已经能把一份需求文档交给 Claude Code，让它写设计、改代码、写单元测试，连自己写的 SQL 都能拿到测试数据库里验证。想弄明白项目里一段代码是怎么跑的，我打开飞书就能问。 这五个月里，有件事一直没变。 我的工作电脑访问不了互联网，打不开 GitHub，也调不了外部大模型的 API。 那我用的 Claude Code，背后到底是谁在回答？ 我装在电脑上的是 Claude Code 客户端。它负责读写项目文件、执行工具。模型请求经过我写的 Go 网关，交给公司内网部署的 DeepSeek 处理。整个过程没有调用 Anthropic 的云端模型。 从 8 月初到 12 月底，我才把这套东…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-26T16:43:37Z"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 8,
+      "multi_source": false,
+      "urls": [
+        "https://noricli.dev"
+      ],
+      "sources": [
+        "hn-cursor-vibe"
+      ],
+      "items": [
+        {
+          "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+          "url": "https://noricli.dev",
+          "summary": "nori CLI is an open source Rust project, with easily decomposed crates, able to orchestrate any agent, running Claude, Codex, Antigravity, Grok, Pi, etc. Any agent that supports ACP works well with this tool. But beyond just a text viewport into your agents’ activity, most of the features everyone uses on the daily aren’t part of the multi-provider protocols: goal loops, session transcripts, fork…",
+          "source_id": "hn-cursor-vibe",
+          "source_name": "HN: Cursor / vibe coding",
+          "published": "Mon, 28 Dec 2026 22:26:21 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 8,
+      "multi_source": false,
+      "urls": [
+        "https://cozec.github.io/silentdiff/"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+          "url": "https://cozec.github.io/silentdiff/",
+          "summary": "Article URL: https://cozec.github.io/silentdiff/ Comments URL: https://news.ycombinator.com/item?id=51141737 Points: 2 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Fri, 01 Jan 2027 02:03:56 +0000"
+        }
+      ]
+    },
+    {
+      "title": "aansensei/sand_stratagem",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 7,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/aansensei/sand_stratagem"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "aansensei/sand_stratagem",
+          "url": "https://github.com/aansensei/sand_stratagem",
+          "summary": "Browser siege-tactics game in vanilla JavaScript: seeded utility AI, morale-driven auto-battles, Canvas 2D and procedural Web Audio. No dependencies.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-21T12:57:07Z"
+        }
+      ]
+    },
+    {
+      "title": "Djekia/Ancient-Warfare",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 7,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/Djekia/Ancient-Warfare"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "Djekia/Ancient-Warfare",
+          "url": "https://github.com/Djekia/Ancient-Warfare",
+          "summary": "Total War-inspired real-time tactics game in Unity 6 - 8 ancient factions, siege battles, commander AI, LAN multiplayer.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-26T23:27:09Z"
+        }
+      ]
+    },
+    {
+      "title": "Super Benbo Quest: TURBO DELUXE on STEAM [99% Off] [$3.50] [Action] [Windows]",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 7,
+      "multi_source": false,
+      "urls": [
+        "https://thumbtack.itch.io/benboquest"
+      ],
+      "sources": [
+        "itch-new-popular"
+      ],
+      "items": [
+        {
+          "title": "Super Benbo Quest: TURBO DELUXE on STEAM [99% Off] [$3.50] [Action] [Windows]",
+          "url": "https://thumbtack.itch.io/benboquest",
+          "summary": "THE LEGENDARY INDIE GAME OF ALL TIME, BANNED FROM STEAM SENCORED BY THE GOVT. BENBO QUEST ILLEGL CONTRABANT",
+          "source_id": "itch-new-popular",
+          "source_name": "itch.io New & Popular",
+          "published": "Sat, 08 Jan 2022 23:03:45 GMT"
+        }
+      ]
+    },
+    {
+      "title": "vyn-7/Game-Designer-Skills",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 7,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/vyn-7/Game-Designer-Skills"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "vyn-7/Game-Designer-Skills",
+          "url": "https://github.com/vyn-7/Game-Designer-Skills",
+          "summary": "Evidence based game design and game development skills, benchmarks, and evaluation tools for AI agents.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-28T02:19:49Z"
+        }
+      ]
+    },
+    {
+      "title": "gabrielmsantos/GameEducationAI",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 7,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/gabrielmsantos/GameEducationAI"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "gabrielmsantos/GameEducationAI",
+          "url": "https://github.com/gabrielmsantos/GameEducationAI",
+          "summary": "Extensible Unity and ASP.NET Core framework for adaptive educational games",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-28T03:06:36Z"
+        }
+      ]
+    },
+    {
+      "title": "L0nE-F0x/parallax-in-blood",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 7,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/L0nE-F0x/parallax-in-blood"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "L0nE-F0x/parallax-in-blood",
+          "url": "https://github.com/L0nE-F0x/parallax-in-blood",
+          "summary": "An open-source, AI-first 3D game engine written in Blood. Build with coding agents, review their changes and edit the same project in Studio.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-28T20:42:44Z"
+        }
+      ]
+    },
+    {
+      "title": "gdfsdjj145/awesome-game-skill",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 7,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/gdfsdjj145/awesome-game-skill"
+      ],
+      "sources": [
+        "github-vibe-coding"
+      ],
+      "items": [
+        {
+          "title": "gdfsdjj145/awesome-game-skill",
+          "url": "https://github.com/gdfsdjj145/awesome-game-skill",
+          "summary": "33 free CLI-ready Game-Feel & Multi-Engine Agent Skills (28 live 60fps/3D labs + 3 MIT web game kits + 12 Pro packs) for Claude Code, Cursor, Codex & Antigravity (gameskill.dev)",
+          "source_id": "github-vibe-coding",
+          "source_name": "GitHub: vibe coding / built with cursor",
+          "published": "2026-12-21T11:30:36Z"
+        }
+      ]
+    },
+    {
+      "title": "danny19862025/video-to-skill",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 7,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/danny19862025/video-to-skill"
+      ],
+      "sources": [
+        "github-vibe-coding"
+      ],
+      "items": [
+        {
+          "title": "danny19862025/video-to-skill",
+          "url": "https://github.com/danny19862025/video-to-skill",
+          "summary": "Turn any video link into reusable AI agent skills — learn daily-task workflows or extract video effects, animations, and styles for Antigravity, Claude Code, Codex, and Cursor.",
+          "source_id": "github-vibe-coding",
+          "source_name": "GitHub: vibe coding / built with cursor",
+          "published": "2026-12-26T23:04:41Z"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: CursorMesh – Visible multi-agent AI cursors for real Chrome and Edge",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 7,
+      "multi_source": false,
+      "urls": [
+        "https://cursormesh.app/"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: CursorMesh – Visible multi-agent AI cursors for real Chrome and Edge",
+          "url": "https://cursormesh.app/",
+          "summary": "Article URL: https://cursormesh.app/ Comments URL: https://news.ycombinator.com/item?id=51111655 Points: 1 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Tue, 29 Dec 2026 23:09:46 +0000"
+        }
+      ]
+    },
+    {
+      "title": "sickn33/agentic-awesome-skills",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 7,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/sickn33/agentic-awesome-skills"
+      ],
+      "sources": [
+        "github-vibe-coding"
+      ],
+      "items": [
+        {
+          "title": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "summary": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "source_id": "github-vibe-coding",
+          "source_name": "GitHub: vibe coding / built with cursor",
+          "published": "2027-01-01T04:34:32Z"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/boristsr/buncha.ai"
+      ],
+      "sources": [
+        "hn-ai-game-tools"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+          "url": "https://github.com/boristsr/buncha.ai",
+          "summary": "Hey all, I have something cool to share back to the community. I'm all in on local AI, and I've been working on an AI router for my brother and friends. It allows us to share our servers and models, assign priorities to tasks, and make better use of our mix of hardware. It’s built for self hosted AI first, which means I’ve tried to solve some of the problems I experience with a local mish-mash of…",
+          "source_id": "hn-ai-game-tools",
+          "source_name": "HN: AI game tools",
+          "published": "Sat, 26 Dec 2026 23:33:23 +0000"
+        }
+      ]
+    },
+    {
+      "title": "will21133/maestro",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/will21133/maestro"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "will21133/maestro",
+          "url": "https://github.com/will21133/maestro",
+          "summary": "Your AI assistant writes the score, Maestro plays it with sampled instruments: mix, stems, MIDI and sheet music for games. Free, for Mac and Windows. 游戏配乐",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-27T14:19:40Z"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: An ESP32 Car Gauge",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/zhengnanli/round-gauge"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: An ESP32 Car Gauge",
+          "url": "https://github.com/zhengnanli/round-gauge",
+          "summary": "Article URL: https://github.com/zhengnanli/round-gauge Comments URL: https://news.ycombinator.com/item?id=51069573 Points: 5 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sun, 27 Dec 2026 02:35:48 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: ScriptPorter Unilang – A Symbolic Language, Windows IDE, and CLI",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://scriptporter.com/unilang.html"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: ScriptPorter Unilang – A Symbolic Language, Windows IDE, and CLI",
+          "url": "https://scriptporter.com/unilang.html",
+          "summary": "Article URL: https://scriptporter.com/unilang.html Comments URL: https://news.ycombinator.com/item?id=51069483 Points: 2 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sun, 27 Dec 2026 02:23:11 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Strip MP4/MOV video metadata in browser RAM (0.25ms, no ffmpeg.wasm)",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://localmetaclean.com/remove-metadata-from-video/"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Strip MP4/MOV video metadata in browser RAM (0.25ms, no ffmpeg.wasm)",
+          "url": "https://localmetaclean.com/remove-metadata-from-video/",
+          "summary": "Article URL: https://localmetaclean.com/remove-metadata-from-video/ Comments URL: https://news.ycombinator.com/item?id=51069311 Points: 3 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sun, 27 Dec 2026 01:59:22 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: I built the backup tool I've been needing",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/orgfrost/frost"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: I built the backup tool I've been needing",
+          "url": "https://github.com/orgfrost/frost",
+          "summary": "Okay, so I have tons of files and no real way to back them up. I've heard of tools like Restic and Backblaze but none of them were quite what I was looking for. So I decided to build my own. It's called Frost. Works in the terminal. Both as a TUI or CLI depending on which you prefer. It works through snapshots. If you're used to GitHub and the way repositories work, it's almost like that. Any fee…",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sun, 27 Dec 2026 01:58:25 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Hydra – Pi-Roam transport over iroh",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://rcarmo.github.io/pi-roam-plugins/plugins/hydra/"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Hydra – Pi-Roam transport over iroh",
+          "url": "https://rcarmo.github.io/pi-roam-plugins/plugins/hydra/",
+          "summary": "Pi-Roam is turning out to be a bit more than a harness. With its built-in remote abstractions, you can actually extend the core to support different transports for remote machines, giving your agents access to all kinds of stuff _directly_. I hacked this together in four hours or so based on some of my old stuff, and it's working beautifully to provide direct access to remote machines without SSH…",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sun, 27 Dec 2026 00:11:31 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Cutter – GitHub Actions Workflows for Trunk-Based Development",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://kerrick.blog/articles/2026/cutter-github-actions-workflows-for-trunk-based-development/"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Cutter – GitHub Actions Workflows for Trunk-Based Development",
+          "url": "https://kerrick.blog/articles/2026/cutter-github-actions-workflows-for-trunk-based-development/",
+          "summary": "Article URL: https://kerrick.blog/articles/2026/cutter-github-actions-workflows-for-trunk-based-development/ Comments URL: https://news.ycombinator.com/item?id=51068292 Points: 2 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sat, 26 Dec 2026 23:45:27 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: py4cl3 (Common Lisp ↔ Python bridge)",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/jcguu95/py4cl3"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: py4cl3 (Common Lisp ↔ Python bridge)",
+          "url": "https://github.com/jcguu95/py4cl3",
+          "summary": "Article URL: https://github.com/jcguu95/py4cl3 Comments URL: https://news.ycombinator.com/item?id=51068223 Points: 2 # Comments: 1",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sat, 26 Dec 2026 23:38:26 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Zero-PII OFAC sanctions MCP server with offline 2036 KMS verification",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://ariadnenexus.com/safe-harbor"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Zero-PII OFAC sanctions MCP server with offline 2036 KMS verification",
+          "url": "https://ariadnenexus.com/safe-harbor",
+          "summary": "Article URL: https://ariadnenexus.com/safe-harbor Comments URL: https://news.ycombinator.com/item?id=51068010 Points: 1 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sat, 26 Dec 2026 23:15:58 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Prompt search in the browser with a 4 MB embedding model",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://promptdatabased.com/prompt-finder"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Prompt search in the browser with a 4 MB embedding model",
+          "url": "https://promptdatabased.com/prompt-finder",
+          "summary": "There are lots of prompt lists on GitHub, which I find exhausting. So I made a tool where you enter your own prompt and get 5 similar ones back. There are 3,000+ in there right now. Your search runs entirely in the browser. The model is potion-base-4M from MinishLab, a lookup table of word-piece vectors, ~4MB as a static file. It works by turning your prompt into a vector and then comparing it wi…",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sat, 26 Dec 2026 23:13:11 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: YOLO – Personal software running at native speed",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/ziolko/yolo"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: YOLO – Personal software running at native speed",
+          "url": "https://github.com/ziolko/yolo",
+          "summary": "Article URL: https://github.com/ziolko/yolo Comments URL: https://news.ycombinator.com/item?id=51067809 Points: 2 # Comments: 1",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sat, 26 Dec 2026 22:54:34 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Snoqualmie Pass Simulator 2027",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://thinkeng.netlify.app/games/countersteer"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Snoqualmie Pass Simulator 2027",
+          "url": "https://thinkeng.netlify.app/games/countersteer",
+          "summary": "Whipped this up over Christmas to reflect my driving experience in WA state. If you've ever driven over a mountain pass, you might find this therapeutic! Comments URL: https://news.ycombinator.com/item?id=51067778 Points: 3 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sat, 26 Dec 2026 22:52:17 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Hill Raisers, an open-world dirt bike game set in San Francisco",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://hillraisers.milespember.com/"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Hill Raisers, an open-world dirt bike game set in San Francisco",
+          "url": "https://hillraisers.milespember.com/",
+          "summary": "I've always loved driving games and wanted to build a dirt bike game set in San Francisco. I'm not an engineer by training, but I've loved using AI tools to bring my ideas to life. The current generation of models make anything feel possible, which is a heady and sometimes scary feeling. I started with Ride Around SF, an open-source repo by @asadbek ( https://x.com/asadbek ). He used Opus 5.6 to…",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sat, 26 Dec 2026 22:45:14 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Portal IRL [video]",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.youtube.com/watch?v=Vg79WQUg7zs"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Portal IRL [video]",
+          "url": "https://www.youtube.com/watch?v=Vg79WQUg7zs",
+          "summary": "Article URL: https://www.youtube.com/watch?v=Vg79WQUg7zs Comments URL: https://news.ycombinator.com/item?id=51067494 Points: 1 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sat, 26 Dec 2026 22:20:24 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: PolymerVCS – A from-the-ground-up VCS designed for game dev",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://polymervcs.com/"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: PolymerVCS – A from-the-ground-up VCS designed for game dev",
+          "url": "https://polymervcs.com/",
+          "summary": "Hi HN, first time long time. I'm Andrew Macdonald, the developer of PolymerVCS. PolymerVCS is a version control system for game development, and for other software projects that have text and (large) binary files. It has a command-line client, a desktop GUI client, and a server, all of which can run on Linux, MacOS, and Windows (the server also has a docker image). Some notable features include:…",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sat, 26 Dec 2026 22:10:30 +0000"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+      "topics": [
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/addisonhuddy/kite"
+      ],
+      "sources": [
+        "hn-show"
+      ],
+      "items": [
+        {
+          "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+          "url": "https://github.com/addisonhuddy/kite",
+          "summary": "Kite is an ultra-lightweight Kafka CLI inspired by kcat. Designed for agents and humans. Written in Zig. All in about a 1MB binary, no JVM. Comments URL: https://news.ycombinator.com/item?id=51067065 Points: 5 # Comments: 0",
+          "source_id": "hn-show",
+          "source_name": "HN Show HN",
+          "published": "Sat, 26 Dec 2026 21:42:43 +0000"
+        }
+      ]
+    },
+    {
+      "title": "[分享创造] SubReplyGuard：帮出海独立开发者在 Reddit 安全涨 Karma、防封号回复的浏览器插件",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1267898#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[分享创造] SubReplyGuard：帮出海独立开发者在 Reddit 安全涨 Karma、防封号回复的浏览器插件",
+          "url": "https://www.v2ex.com/t/1267898#reply0",
+          "summary": "做海外独立开发的朋友应该都懂 Reddit 的痛： 前段时间打开自己注册了半年的 Reddit 号一看： Account Age ：191d Total Karma ：7 Comment Karma ：6 想在 Reddit 上做冷启动、找种子用户，结果门槛卡得死死的： Karma 太低发不了帖 ：稍微有点流量的 Subreddit 都有 Karma/账龄门槛，评论发出去直接被 AutoMod 静默吞掉，自己还以为发成功了。 稍微带点推广味就被封/被踩 ：Reddit 用户对硬广和“AI 味回复”极其敏感，一不小心发个链接、或者用了 delve / game-changer 这类 AI 套话，轻则删评拉黑，重则整个号 Shadowban。 为了解决这个问题，我做了 SubReplyGuard （网站 + Chrome 扩展），专门帮独立开发者和出海运营 安全涨 Karma 和 合规回复不…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-27T01:45:51Z"
+        }
+      ]
+    },
+    {
+      "title": "[分享发现] 分享一个印度班加罗尔骑小电驴抢外卖的网页游戏，路上还能互扔人字拖",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1267888#reply1"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[分享发现] 分享一个印度班加罗尔骑小电驴抢外卖的网页游戏，路上还能互扔人字拖",
+          "url": "https://www.v2ex.com/t/1267888#reply1",
+          "summary": "前两天刷到一个印度独立开发者做的网页小游戏，叫 Delivery Kalesh（Kalesh 在印度俚语里差不多就是街头扯皮、大乱斗的意思）。玩法有点像早年的暴力摩托混马里奥赛车，只不过背景换成了班加罗尔街头送外卖。 开局先选个恶搞外卖平台（BlinkShit、Thwiggy、Bhomato 这类），然后跟着小地图黄标去抢包裹，抢到再顺着绿线送到终点。比较离谱的是路上红灯真得停，闯红灯会被直接罚停，后面的人骑脸就超过去了。 路上的绿圈能捡道具互相搞事：人字拖（Hawai Chappal）轻按抽人、长按可以扔出去；老爹的皮带（Baap Ka Belt）攻击距离特别长；还有排灯节鞭炮、窜天猴，以及喝口热茶（Garam Chai）加速 25 km/h。唯一要躲的是红圈里的柠檬辣椒（Nimbu Mirchi），撞上去左右方向键直接反转，我刚才连踩两次，直接怼墙上了。 原站打开只有光秃秃一个游戏框…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-27T00:27:08Z"
+        }
+      ]
+    },
+    {
+      "title": "[iPhone] Java 后端开发失业后从 0 到 1 撮一个 app 已上架美区 app store 可愁死我了",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268133#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[iPhone] Java 后端开发失业后从 0 到 1 撮一个 app 已上架美区 app store 可愁死我了",
+          "url": "https://www.v2ex.com/t/1268133#reply0",
+          "summary": "RT，先介绍一下 App： HabitFlip 是一款帮助用户养成好习惯、打卡戒除坏习惯的 App，目前上架了美区 App Store。链接放在这里：HabitFlip。 跟身边朋友聊下来，大家的第一反应大多是“感觉没什么意思”。我自己也有些担心，这类产品的目标用户是不是比较少。 之所以选这个方向，是一个多月前注册了 Muse，让它抓取和分析独立开发者的产品赛道。当时看到健康类 App 有增长，最后推荐到了习惯管理这个方向。从开始开发到发布，前后花了差不多一个月。 现在上架十多天，浏览量和下载量都很少，也尝试投了 Apple Ads，但获客成本比预期高。做到这一步有点迷茫：是产品定位太宽泛，还是冷启动的推广方式有问题？ 想请教有美区 App 运营经验的大佬： 习惯管理这种竞争比较充分的赛道，新 App 应该怎么找第一批用户？ 我也考虑过面向夜班、轮班人群，把“计划随班次调整”作为特色，这…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-28T03:42:40Z"
+        }
+      ]
+    },
+    {
+      "title": "[程序员] 都说现在不会编程的人也能做软件, 有点儿好奇,这里手的\"不会编程的人\" 已经扩散到多大范围了?",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268129#reply8"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[程序员] 都说现在不会编程的人也能做软件, 有点儿好奇,这里手的\"不会编程的人\" 已经扩散到多大范围了?",
+          "url": "https://www.v2ex.com/t/1268129#reply8",
+          "summary": "AI 现在确实越来越厉害, 作为一个程序员,感觉 AI 确实可以替代掉我的工作了. 但是,现在越来越多的看到, 类似\"不会编程的人也能做软件\"的言论: 当然我不怀疑原先的产品经理, 原先的 UI 设计师等都能独立开发软件了,毕竟他们的工作多少和软件领域是沾边的. 但是我怀疑是否一个当前工作和软件开发完全不沾边的人, 是否能使用 AI 独立开发软件. 因为个人周围也都是程序员, 无法准确评估现在这个\"不会编程的人也能做软件\"的人群范围已经有多大了, 开一个帖子来讨论讨论, 也增长一下见识.",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-28T03:33:25Z"
+        }
+      ]
+    },
+    {
+      "title": "[程序员] [iOS 送码] 自己写的胶片相机 Aurel，进群就送永久买断码，最后 500 个",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268116#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[程序员] [iOS 送码] 自己写的胶片相机 Aurel，进群就送永久买断码，最后 500 个",
+          "url": "https://www.v2ex.com/t/1268116#reply0",
+          "summary": "上次来 V 站分享 Aurel，没想到这么多 V 友想试，准备的 5 个码根本不够分 😂 这次干脆把手里最后 500 个永久买断码都拿出来送了，进群就能领，不用抢楼，也不用抽奖。 给第一次看到的朋友简单介绍一下，Aurel 是我自己写的一款 iPhone 胶片相机，目前有 22 款不同风格的机身，支持胶片实况、电影感视频、RAW 拍摄，也能导入相册里的老照片。 没有广告，没有水印，也不用注册登录。 下载地址 Aurel 相机 - 35mm 复古胶片原片直出 关于送码 微信扫码进群，免费领取永久买断兑换码 最后 500 个，送完即止 活动截止到 2027 年 1 月 15 日 群二维码 1 月 4 日前有效，如果过期了可以回帖提醒我更新。 建群也是想方便大家交流拍照心得，平时可以一起晒晒照片，有什么不好用的地方直接在群里吐槽就行，我慢慢改。",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-28T03:09:46Z"
+        }
+      ]
+    },
+    {
+      "title": "[职场话题] 百度外包岗位是否考虑入职？",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268093#reply43"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[职场话题] 百度外包岗位是否考虑入职？",
+          "url": "https://www.v2ex.com/t/1268093#reply43",
+          "summary": "本人 33 岁，Golang 开发，6 月份被虾皮裁员后休息了半年，12 月开始面试。目前面了五家公司，感觉都不太打算招人，只有百度的一个外包岗位给了 offer，薪资约 20k。 请帮各位大佬帮忙分析下几个问题并给出建议： 1）接受外包岗位会对后续跳槽和长期职业发展产生哪些影响； 2）外包公司通常工作强度和加班情况如何； 3）在当前工作不好找、又有半年多 gap 的情况下，该如何权衡这个 offer，后续求职是否会受影响。",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-28T02:22:02Z"
+        }
+      ]
+    },
+    {
+      "title": "赶在 2026 的尾巴,签署了无限期合同.",
+      "topics": [
+        "副业机会 · 痛点",
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity",
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268041"
+      ],
+      "sources": [
+        "agent-reach-v2ex-hot"
+      ],
+      "items": [
+        {
+          "title": "赶在 2026 的尾巴,签署了无限期合同.",
+          "url": "https://www.v2ex.com/t/1268041",
+          "summary": "![](https://res.cloudinary.com/xubingok/image/upload/v1798420257/blog/8a1bcce4566526f87f627163c0a51120.png) ![](https://res.cloudinary.com/xubingok/image/upload/v1798420273/blog/c217bb2798dbb2bca318b2d0e8d43671.png) 虽然碰到裁员也没什么卵用.但终归是周一的好消息吧",
+          "source_id": "agent-reach-v2ex-hot",
+          "source_name": "V2EX 热帖 API",
+          "published": 1798420312
+        }
+      ]
+    },
+    {
+      "title": "假如明天就要失业，接下来有什么打算？",
+      "topics": [
+        "副业机会 · 痛点",
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity",
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268033"
+      ],
+      "sources": [
+        "agent-reach-v2ex-hot"
+      ],
+      "items": [
+        {
+          "title": "假如明天就要失业，接下来有什么打算？",
+          "url": "https://www.v2ex.com/t/1268033",
+          "summary": "最近 v 站刷到很多 AI 时代悲观的帖子 特别是晚上刷到基本就焦虑失眠了 现在 AI 太牛逼了，刚好公司最近也有些要裁员的小道消息 不得不做做后面的打算了 如果是我的话 可能要做的 1.争取离职赔偿，如果公司违法辞退一定争取 2N，因为搞不好真离职即退休了 2.改下简历，再试试找一下工作 3.如果找不到，难道要铁人三项？哎算了，书呆子一个真搞不来 4.或者回老家进厂拧螺丝了.. 5.啥？All in 独立开发？那是不可能的，虽然之前也开发了几个小玩意，收入寥寥，当个兴趣爱好还差不多.. 6.回家养猪？种地？我没有地啊！",
+          "source_id": "agent-reach-v2ex-hot",
+          "source_name": "V2EX 热帖 API",
+          "published": 1798418298
+        }
+      ]
+    },
+    {
+      "title": "重复暴论：AI 真正让 Linux 桌面好用了",
+      "topics": [
+        "副业机会 · 痛点",
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity",
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1267985"
+      ],
+      "sources": [
+        "agent-reach-v2ex-hot"
+      ],
+      "items": [
+        {
+          "title": "重复暴论：AI 真正让 Linux 桌面好用了",
+          "url": "https://www.v2ex.com/t/1267985",
+          "summary": "如果纯干活，以前 jb 全家桶，VSCode 加命令行工具，配个浏览器完全满足需求。 但是一旦涉及其他日常使用一堆问题： 什么叫配好的输入法只能在 Wayland 用，X11 和 Xwayland 弹不出来， 大部分日常应用都没有，以前 wine 和 proton 不成熟，改一堆配置还不一定能用， 用的 4K 屏，开发软件都清晰锐利，但其他的一堆缩放问题，广色域和 HDR 支持也很差， 想看个视频吧 Linux 根本没好用的 Emby 客户端，浏览器也因为 DRM 只能看低清，叠加上面问题体验就很差， 还有桌面组件也不稳定，什么叫更新了系统桌面一半全是黑块还巨卡，排查了老半天才发现是新版 KDE 默认加了模糊，但是我的显卡不支持这种 shader， 还有不知道多少小问题... 上面的问题想折腾也能自己搞定，但是太耗费精力了，不知道要翻多少、试多少资料，最后就解决一个痒点，不如直接用成熟的…",
+          "source_id": "agent-reach-v2ex-hot",
+          "source_name": "V2EX 热帖 API",
+          "published": 1798372575
+        }
+      ]
+    },
+    {
+      "title": "[职场话题] 看到老哥被裁/找工作有感",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268421#reply2"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[职场话题] 看到老哥被裁/找工作有感",
+          "url": "https://www.v2ex.com/t/1268421#reply2",
+          "summary": "AI 确实对程序员冲击很大 目前感觉确实是离职既失业的概率很大 去年下半年有个一起离职的老哥目前还没找到 也不知道是我在外包这里能干多久 14.5k 到手有个 1.3k 左右 外包目前看还比较稳定 也是 35+的老登 哎真实一眼看不到头 马上又要过年了回家了 个人问题也没解决 存款才 40 左右 哎 成都目前放假一直跌 就打算租房 前 2 年的行情感觉也没这个差 迷茫",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-29T03:19:35Z"
+        }
+      ]
+    },
+    {
+      "title": "[分享创造] 一时兴起，折腾了一个属于自己的 Web 桌面「MeowvOS」",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268415#reply4"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[分享创造] 一时兴起，折腾了一个属于自己的 Web 桌面「MeowvOS」",
+          "url": "https://www.v2ex.com/t/1268415#reply4",
+          "summary": "一直很喜欢 macOS 的设计与交互，于是尝试在浏览器里打造一个属于自己的桌面系统 —— MeowvOS 。 目前已实现桌面、程序坞、窗口管理、控制中心、台前调度、小组件、壁纸，以及音乐、电台、文件预览等内置应用。 在线体验： https://meowv.com/ 开源地址： https://github.com/Meowv/Meowv 只是为了满足自己的使用需求，慢慢折腾成了现在的样子。 目前仍处于预览阶段，还有不少细节在持续打磨。 欢迎感兴趣的 V 友体验、吐槽、提建议，也欢迎一起折腾、共同维护。",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-29T03:02:23Z"
+        }
+      ]
+    },
+    {
+      "title": "[职场话题] 北京 35+ 前端被裁后的下篇",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268403#reply41"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[职场话题] 北京 35+ 前端被裁后的下篇",
+          "url": "https://www.v2ex.com/t/1268403#reply41",
+          "summary": "算是今年的总结吧 被裁两个整月了，简单说说这两个月的求职经历 距离被裁已经两个整月了。 上篇帖子是被裁一个月的时候发的，地址在这: https://www.v2ex.com/t/1259332#reply103 当时心态比较崩，甚至动了转行的念头。发帖后不少 V 友说我的心态太差，后来自己也慢慢调整了一下。今天简单说说这两个月的后续。 一、两个月内，面了 3 家公司 目前一共面试了 3 家，结果如下： 1. 第一家：几十人的小公司 面试通过了，但是在了解到我原来的 base 薪资后，就没有下文了。估计是薪资预期不匹配。 2. 第二家：某银行外包岗位 一共经历了初面、复试，以及前端负责人、项目经理等领导参与的三面。 整体聊得很顺利，对方也比较满意，面试结束后就要求尽快入职。 本来我都打算接了，毕竟离家近，单程通勤只需要半小时。 结果外包公司最多只能给 15K，而且还要求出具什么无犯罪记录证…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-29T02:37:00Z"
+        }
+      ]
+    },
+    {
+      "title": "我这个需求是买 macbook air 好还是 pro 好",
+      "topics": [
+        "副业机会 · 痛点",
+        "Vibe Coding 商业化"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity",
+        "vibe-coding-commercial"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268254"
+      ],
+      "sources": [
+        "agent-reach-v2ex-hot"
+      ],
+      "items": [
+        {
+          "title": "我这个需求是买 macbook air 好还是 pro 好",
+          "url": "https://www.v2ex.com/t/1268254",
+          "summary": "想买一台生活机，不碰任何开发，vibe coding 和 AI Agent 内容，当一个文科生的机器来使用，纯粹拿来浏览网页，做笔记，看视频这些的 你们会推荐 macbook air 还是 macbook pro macbook air 有更轻的重量，更便携，跑上面的场景也足够，而且这个机器我肯定也是希望他能够随手拿起来用的，比如能够在沙发上用，床上用。 但是 macbook pro 有高刷（但是 air 外接显示器也能高刷，并且 air 的小尺寸屏幕没高刷影响不是很大） 但是 macbook pro 有更好的屏幕效果（不过 air 的也不差）和音响 但是 macbook pro 有风扇（不过如果 air 日常低负载使用的话应该也用不到风扇吧） 目前是考虑二手的 macbook pro m2pro 32G+1T 和 macbook air M4 32+1T 里面选，价格差不多，你们会推荐…",
+          "source_id": "agent-reach-v2ex-hot",
+          "source_name": "V2EX 热帖 API",
+          "published": 1798503437
+        }
+      ]
+    },
+    {
+      "title": "[分享创造] 1 代和 2 代 HomePod mini 免「家庭」直组 2.0 立体声 + 顶部声音光晕随专辑封面变色",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268718#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[分享创造] 1 代和 2 代 HomePod mini 免「家庭」直组 2.0 立体声 + 顶部声音光晕随专辑封面变色",
+          "url": "https://www.v2ex.com/t/1268718#reply0",
+          "summary": "距上次在 V 站汇报 2.3.0（支持 AirPlay 2 / HomePod）过去两周，这期间陆续发了 2.4 和刚发布的 2.5.0，基本都在「HomePod + Mac 当桌面音箱」的几个真实痛点,发现 HomePod 挺好玩的。 任意两台独立 AirPlay 音箱直拆 2.0 左右声道：苹果「家庭」App 不让 1 代和 2 代 HomePod mini 组立体声对，现在直接在 Mac 菜单栏就能把两台独立 AirPlay 音箱分 L / R，预设还会自动记住声道分配。 HomePod 声音光晕（Sound Glow，需 audioOS 27.2+）：菜单栏一键让 HomePod 顶部灯光跟着 Apple Music / Spotify 专辑封面实时取色，或者常驻暖阳 / 深海 / 极光 / 糖果 4 套氛围色板。 AirPlay 细节补齐：支持 120ms 低延迟缓冲档、轻触…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-30T03:04:21Z"
+        }
+      ]
+    },
+    {
+      "title": "[分享创造] 做了个送外卖的掌机游戏《单王》，到楼下送几单？",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268710#reply1"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[分享创造] 做了个送外卖的掌机游戏《单王》，到楼下送几单？",
+          "url": "https://www.v2ex.com/t/1268710#reply1",
+          "summary": "PWA 直接玩，不用装： 浏览器打开 过去一周在 lopda 平台 做了个游戏，专门写外卖小哥的，叫做《单王》，一个外卖站里接单送单最多的，就叫单王，灵感来自徐峥的一部电影。玩家作为外卖小哥，骑着电驴转战全国各地，终于攒够钱在老家盖了房，迎娶了心仪的女主播回家。 这个游戏有以下几个特点。 手感好，节奏好，机制简单明了。这个是掌机动作游戏的基本素养。 场景是截取中国大城市真实地图手绘制作的，在这些大城市片区工作、学习、生活过的人应该会会心一笑。从最早的北京国贸，到五道口、学院路，再拓展到上海外滩和五角场，广州石牌村和珠江新城，深圳华强北、重庆解放碑，成都春熙路，杭州湖滨，西安钟楼，长沙五一广场。。。 十局游戏就是一年，游戏机制跟着中国外卖行业的变迁而变化。 游戏预览 幕后故事 最近在尝试在线生成游戏地图，给一个 GPS 定位直接就把真实地图信息转换成游戏地图，这样就可以随时“在家楼下送几单…",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-30T02:49:29Z"
+        }
+      ]
+    },
+    {
+      "title": "[职场话题] 吐槽下奇葩的财务，自己不懂业务还在瞎逼逼",
+      "topics": [
+        "副业机会 · 痛点"
+      ],
+      "topic_ids": [
+        "sideline-pain-opportunity"
+      ],
+      "score": 6,
+      "multi_source": false,
+      "urls": [
+        "https://www.v2ex.com/t/1268682#reply0"
+      ],
+      "sources": [
+        "v2ex-latest"
+      ],
+      "items": [
+        {
+          "title": "[职场话题] 吐槽下奇葩的财务，自己不懂业务还在瞎逼逼",
+          "url": "https://www.v2ex.com/t/1268682#reply0",
+          "summary": "财务搞笑的很， 之前工程项目结束，审计方出具了《审计定案表》。 项目经理要求他拿一份原件 他跟项目经理说他不要。 现在原件三份 2 份公司，一份我这里 他要求需要， 我说我给你肯定是全套的给你。 他又不干了 说只要其中拿一本，不要全套的。 我说那就不行 是一个整体，他还备注说原件在我们部门。 搞笑",
+          "source_id": "v2ex-latest",
+          "source_name": "V2EX 最新",
+          "published": "2026-12-30T02:14:16Z"
+        }
+      ]
+    },
+    {
+      "title": "Sunwood-ai-labs/RallyDynamics",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 5,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/Sunwood-ai-labs/RallyDynamics"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "Sunwood-ai-labs/RallyDynamics",
+          "url": "https://github.com/Sunwood-ai-labs/RallyDynamics",
+          "summary": "6-DOF vehicle dynamics, two-layer tyre thermal/wear model, aero/slipstream, surface grip map, and racing AI plugin for Unreal Engine",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-26T01:31:26Z"
+        }
+      ]
+    },
+    {
+      "title": "YiChen332649591/pinding",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 5,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/YiChen332649591/pinding"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "YiChen332649591/pinding",
+          "url": "https://github.com/YiChen332649591/pinding",
+          "summary": "Open-source local AI game workbench: go from an idea to a playable game, or decompose existing game repos into reusable modules and reassemble new games. 本地开源的「AI 制作 + 模块拼装」游戏工作台：一句话做游戏，也能拆已有游戏模块拼装新游。",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-26T09:36:17Z"
+        }
+      ]
+    },
+    {
+      "title": "GustafMos/motead",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 5,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/GustafMos/motead"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "GustafMos/motead",
+          "url": "https://github.com/GustafMos/motead",
+          "summary": "Mote/AD: a game engine built for AI agents. They look at a running game, play it, change it live and test it through text commands. Rust core, C# scripts, HTML/CSS interfaces.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2026-12-28T09:41:27Z"
+        }
+      ]
+    },
+    {
+      "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 5,
+      "multi_source": false,
+      "urls": [
+        "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development"
+      ],
+      "sources": [
+        "gd-ai"
+      ],
+      "items": [
+        {
+          "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
+          "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+          "summary": "Paradox Interactive, the developer behind games like Crusader Kings, reportedly told staff that they have to use AI in development or face consequences for refusing.",
+          "source_id": "gd-ai",
+          "source_name": "Game Developer",
+          "published": "Tue, 29 Dec 2026 16:17:28 GMT"
+        }
+      ]
+    },
+    {
+      "title": "musbahi-git/Fatebinder-LeedsAIBox2026",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 5,
+      "multi_source": false,
+      "urls": [
+        "https://github.com/musbahi-git/Fatebinder-LeedsAIBox2026"
+      ],
+      "sources": [
+        "github-game-ai"
+      ],
+      "items": [
+        {
+          "title": "musbahi-git/Fatebinder-LeedsAIBox2026",
+          "url": "https://github.com/musbahi-git/Fatebinder-LeedsAIBox2026",
+          "summary": "3D multiplayer roguelike built for Leeds AI Box 2026. Rust game logic and procedural generation, Three.js rendering, socket multiplayer.",
+          "source_id": "github-game-ai",
+          "source_name": "GitHub: game-dev + AI repos",
+          "published": "2027-01-01T03:40:21Z"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: StartScreen – share your vibe coded games",
+      "topics": [
+        "AI 做游戏"
+      ],
+      "topic_ids": [
+        "ai-game-dev"
+      ],
+      "score": 3,
+      "multi_source": false,
+      "urls": [
+        "https://startscreen.gg/"
+      ],
+      "sources": [
+        "hn-ai-game-tools"
+      ],
+      "items": [
+        {
+          "title": "Show HN: StartScreen – share your vibe coded games",
+          "url": "https://startscreen.gg/",
+          "summary": "My friends and I are having a blast building games on the side with the incredible new models (6.3 Astra, Neon, Opus 5.6) However, none of us are playing each other's games because publishing a game is still too much of a hassle. No more: point your coding agent to StartScreen's llms.txt and it will publish your game for you WITHOUT YOU HAVING TO DO ANYTHING! (client and client + server games! Ru…",
+          "source_id": "hn-ai-game-tools",
+          "source_name": "HN: AI game tools",
+          "published": "Sun, 27 Dec 2026 00:07:48 +0000"
+        }
+      ]
+    }
+  ]
+}
